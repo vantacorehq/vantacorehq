@@ -13,7 +13,7 @@ I design and build storage components, memory primitives, observability tools, a
 | [NEXUS-WAL](https://github.com/vantacorehq/nexus-wal) | Append-only write-ahead log with checksummed records, recovery, group commit, and fault injection |
 | [folio](https://github.com/vantacorehq/folio) | Append-only double-entry journal with balanced postings, idempotency keys, and torn-write recovery |
 | [vanta-alloc](https://github.com/vantacorehq/vanta-alloc) | Zero-dependency bump allocator with native memory mapping on Linux and Windows |
-| [envguard](https://github.com/vantacorehq/envguard) | Dependency-free environment-file validation and secret-leak checks |
+| [breaker](https://github.com/vantacorehq/breaker) | Dependency-free circuit breaker with bounded half-open probes and explicit state transitions |
 
 ## Engineering principles
 
