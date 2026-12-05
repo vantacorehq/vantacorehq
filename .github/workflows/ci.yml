@@ -23,7 +23,7 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
-      - name: Validate SVG and HTML references
+      - name: Validate profile assets and interactive interfaces
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -36,6 +36,7 @@ jobs:
               "assets/engineering-map.svg",
               "assets/engineering-stats.svg",
               "site/index.html",
+              "observatory/index.html",
               "SECURITY.md",
               "CONTRIBUTING.md",
           ]
@@ -49,10 +50,17 @@ jobs:
 
           if "VANTACORE" not in readme or "engineering-map.svg" not in readme:
               raise SystemExit("Profile README is missing required brand content.")
+          if "BLACKBOX OBSERVATORY" not in readme:
+              raise SystemExit("Profile README is missing the BLACKBOX entry point.")
 
-          html = (root / "site/index.html").read_text(encoding="utf-8")
-          if "<title>" not in html or "VantaCore Systems" not in html:
+          site = (root / "site/index.html").read_text(encoding="utf-8")
+          if "<title>" not in site or "VantaCore Systems" not in site:
               raise SystemExit("Engineering site metadata is incomplete.")
 
-          print("Profile validation passed.")
+          observatory = (root / "observatory/index.html").read_text(encoding="utf-8")
+          for marker in ("VANTA//BLACKBOX", "command-form", "repo-grid", "api.github.com/users/vantacorehq"):
+              if marker not in observatory:
+                  raise SystemExit(f"Observatory is missing required interface marker: {marker}")
+
+          print("Profile, site, SVG, and observatory validation passed.")
           PY
