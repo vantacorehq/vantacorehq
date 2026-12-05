@@ -12,8 +12,6 @@
 <p align="center">
   <a href="https://github.com/vantacorehq?tab=repositories">REPOSITORIES</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/vantacorehq/vantacorehq/tree/main/observatory">BLACKBOX OBSERVATORY</a>
-  &nbsp;·&nbsp;
   <a href="https://github.com/vantacorehq/orders">ENGINEERING INQUIRIES</a>
   &nbsp;·&nbsp;
   <a href="https://x.com/vantacorehq">UPDATES</a>
@@ -21,11 +19,13 @@
 
 ---
 
-## BLACKBOX / Systems Observatory
+## VantaCore / Systems Console
 
-An interactive, live index of the VantaCore engineering surface. Explore public projects, filter by language and activity, inspect aggregate repository telemetry, and use the built-in command interface.
+<p align="center">
+  <img src="assets/profile-console.svg" alt="VantaCore Systems Console: engineering domains, pipeline, and principles" width="100%">
+</p>
 
-**[OPEN THE BLACKBOX OBSERVATORY ↗](https://github.com/vantacorehq/vantacorehq/tree/main/observatory)**
+A compact map of the engineering surface: the systems we work on, the constraints that shape them, and the verification path expected before implementation is considered complete.
 
 ## Engineering activity
 
@@ -67,11 +67,10 @@ Explore the [public repositories](https://github.com/vantacorehq?tab=repositorie
 
 ## Quality & security
 
-Changes are checked through GitHub Actions. The repository includes automated profile-asset validation and a deployment workflow for the public engineering site.
+Changes are checked through GitHub Actions, including automated validation of the profile assets.
 
 - [Security policy](SECURITY.md)
 - [Contribution guide](CONTRIBUTING.md)
-- [Engineering site source](site/)
 
 ## Work with VantaCore
 
