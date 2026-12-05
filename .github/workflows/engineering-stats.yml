@@ -1,0 +1,41 @@
+name: Refresh engineering activity
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/scripts/update_stats.py"
+      - ".github/workflows/engineering-stats.yml"
+      - "README.md"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: engineering-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+      - name: Generate statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/update_stats.py
+      - name: Commit changed statistics
+        run: |
+          if [ -z "$(git status --porcelain -- assets/engineering-stats.svg)" ]; then
+            echo "Statistics are unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/engineering-stats.svg
+          git commit -m "chore: refresh engineering activity"
+          git push
