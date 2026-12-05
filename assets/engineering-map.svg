@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="t d">
+<title id="t">VantaCore engineering map</title><desc id="d">Five engineering domains connected by a common correctness and verification workflow.</desc>
+<rect width="1000" height="260" rx="14" fill="#11151a" stroke="#343b45"/>
+<g stroke="#bd914b" stroke-opacity=".55" stroke-width="1.5" fill="none"><path d="M500 128V166M100 166H900M100 166V188M300 166V188M500 166V188M700 166V188M900 166V188"/></g>
+<rect x="370" y="22" width="260" height="54" rx="7" fill="#242a32" stroke="#b98b45"/>
+<text x="500" y="44" text-anchor="middle" fill="#e8c47f" font-family="Arial" font-size="12" letter-spacing="2">VANTACORE SYSTEMS</text>
+<text x="500" y="61" text-anchor="middle" fill="#aeb7c3" font-family="Arial" font-size="10">CORRECTNESS · MEASUREMENT · RELIABILITY</text>
+<path d="M500 76V103" stroke="#bd914b" stroke-width="1.5"/>
+<rect x="390" y="103" width="220" height="50" rx="6" fill="#171c22" stroke="#687381"/>
+<text x="500" y="124" text-anchor="middle" fill="#e6e9ef" font-family="Arial" font-size="12" letter-spacing="1.5">ENGINEERING CORE</text>
+<text x="500" y="140" text-anchor="middle" fill="#9aa4b1" font-family="Arial" font-size="10">DESIGN → IMPLEMENT → VERIFY</text>
+<g font-family="Arial" text-anchor="middle">
+<g><rect x="20" y="188" width="160" height="48" rx="5" fill="#1b2027" stroke="#9b7540"/><text x="100" y="208" fill="#e2bd78" font-size="11">SYSTEMS</text><text x="100" y="223" fill="#9da7b4" font-size="9">RUNTIME · MEMORY</text></g>
+<g><rect x="220" y="188" width="160" height="48" rx="5" fill="#1b2027" stroke="#9b7540"/><text x="300" y="208" fill="#e2bd78" font-size="11">STORAGE</text><text x="300" y="223" fill="#9da7b4" font-size="9">DATA · RECOVERY</text></g>
+<g><rect x="420" y="188" width="160" height="48" rx="5" fill="#1b2027" stroke="#9b7540"/><text x="500" y="208" fill="#e2bd78" font-size="11">RELIABILITY</text><text x="500" y="223" fill="#9da7b4" font-size="9">FAULTS · TESTING</text></g>
+<g><rect x="620" y="188" width="160" height="48" rx="5" fill="#1b2027" stroke="#9b7540"/><text x="700" y="208" fill="#e2bd78" font-size="11">INFRASTRUCTURE</text><text x="700" y="223" fill="#9da7b4" font-size="9">TOOLS · OBSERVABILITY</text></g>
+<g><rect x="820" y="188" width="160" height="48" rx="5" fill="#1b2027" stroke="#9b7540"/><text x="900" y="208" fill="#e2bd78" font-size="11">PAYMENTS & SECURITY</text><text x="900" y="223" fill="#9da7b4" font-size="9">TRANSACTIONS · TRUST</text></g>
+</g></svg>
