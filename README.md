@@ -1,31 +1,30 @@
 # VantaCore Systems
 
-Independent systems engineering focused on infrastructure that must remain predictable under load, failure, and concurrency.
+**Systems engineering for software that has to stay correct under pressure.**
 
-I design and build storage components, memory primitives, observability tools, and payment/data infrastructure. The work spans implementation, failure handling, testing, and operational boundaries — not just demos that compile.
+VantaCore builds and reviews infrastructure where reliability is a design requirement — not a claim added after implementation. The focus is on clear system boundaries, predictable behavior, controlled resource use, and correctness across concurrency, failure, and recovery.
 
-## Selected engineering work
+The work covers the engineering lifecycle: understanding constraints, designing the architecture, implementing critical components, testing adverse conditions, measuring real behavior, and documenting operational limits. The objective is software that can be inspected, reasoned about, and maintained — not merely code that passes a happy-path demo.
 
-| Project | Focus |
-|---|---|
-| [NetScope](https://github.com/vantacorehq/netscope) | Linux network observability with eBPF, userspace flow correlation, terminal UI, and Prometheus output |
-| [epoch-map](https://github.com/vantacorehq/epoch-map) | Fixed-capacity concurrent hash map with atomic slot ownership and quiescent reclamation |
-| [NEXUS-WAL](https://github.com/vantacorehq/nexus-wal) | Append-only write-ahead log with checksummed records, recovery, group commit, and fault injection |
-| [folio](https://github.com/vantacorehq/folio) | Append-only double-entry journal with balanced postings, idempotency keys, and torn-write recovery |
-| [vanta-alloc](https://github.com/vantacorehq/vanta-alloc) | Zero-dependency bump allocator with native memory mapping on Linux and Windows |
-| [breaker](https://github.com/vantacorehq/breaker) | Dependency-free circuit breaker with bounded half-open probes and explicit state transitions |
+## Engineering approach
 
-## Engineering principles
+- **Correctness first.** Define invariants and observable guarantees before optimizing.
+- **Failure-aware by design.** Treat interruption, partial writes, malformed input, resource exhaustion, and recovery as first-class cases.
+- **Measured performance.** Benchmark representative workloads, publish the conditions, and avoid unsupported performance claims.
+- **Deliberate complexity.** Keep interfaces small, dependencies justified, and resource ownership explicit.
+- **Evidence over appearance.** Back engineering decisions with tests, reproducible results, and clear documentation.
 
-- State guarantees and limitations explicitly.
-- Test failure paths, malformed input, and boundary conditions — not only the happy path.
-- Keep dependencies intentional and minimize them where that is a real design benefit.
-- Measure performance on a named workload and machine; never present a benchmark as a universal promise.
-- Separate working implementations from prototypes and document what is not production-ready.
+## Capabilities
 
-## Work
+Systems architecture · Low-level and performance-critical software · Storage and data infrastructure · Memory and concurrency primitives · Reliability engineering · Developer and observability tooling · Technical reviews
 
-For architecture reviews, systems implementation, storage and runtime engineering, or reliability work:
+## Engagements
 
-- [VantaCore orders](https://github.com/vantacorehq/orders)
-- [X](https://x.com/vantacorehq)
+Available for focused engineering work, implementation, architecture reviews, and reliability assessments.
+
+**Work inquiries:** [VantaCore Orders](https://github.com/vantacorehq/orders)  
+**Updates:** [@vantacorehq](https://x.com/vantacorehq)
+
+---
+
+*VantaCore Systems — independent engineering, built around explicit guarantees.*
