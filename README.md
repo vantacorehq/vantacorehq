@@ -1,10 +1,23 @@
-# VantaCore Systems
+<!-- VANTACORE / PROFILE -->
 
-**Systems engineering for software that has to stay correct under pressure.**
+<p align="center">
+  <img src="assets/vantacore-header.svg" alt="VantaCore Systems — independent systems engineering" width="100%">
+</p>
 
-VantaCore builds and reviews infrastructure where reliability is a design requirement — not a claim added after implementation. The focus is on clear system boundaries, predictable behavior, controlled resource use, and correctness across concurrency, failure, and recovery.
+<p align="center">
+  <strong>INDEPENDENT SYSTEMS ENGINEERING</strong><br>
+  <sub>Correctness under pressure. Performance with evidence. Infrastructure built to last.</sub>
+</p>
 
-The work covers the engineering lifecycle: understanding constraints, designing the architecture, implementing critical components, testing adverse conditions, measuring real behavior, and documenting operational limits. The objective is software that can be inspected, reasoned about, and maintained — not merely code that passes a happy-path demo.
+<p align="center">
+  <a href="https://github.com/vantacorehq?tab=repositories">REPOSITORIES</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/vantacorehq/orders">ENGINEERING INQUIRIES</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/vantacorehq">UPDATES</a>
+</p>
+
+---
 
 ## Engineering activity
 
@@ -12,28 +25,54 @@ The work covers the engineering lifecycle: understanding constraints, designing 
 ![Engineering activity](./assets/engineering-stats.svg)
 <!-- generated-stats:end -->
 
-![Contribution snake](https://raw.githubusercontent.com/vantacorehq/vantacorehq/output/contribution-snake.svg#gh-light-mode-only)
-![Contribution snake](https://raw.githubusercontent.com/vantacorehq/vantacorehq/output/contribution-snake-dark.svg#gh-dark-mode-only)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vantacorehq/vantacorehq/output/contribution-snake-dark.svg" alt="Contribution activity" width="100%">
+</p>
 
-## Engineering approach
+## What we build
 
-- **Correctness first.** Define invariants and observable guarantees before optimizing.
-- **Failure-aware by design.** Treat interruption, partial writes, malformed input, resource exhaustion, and recovery as first-class cases.
-- **Measured performance.** Benchmark representative workloads, publish the conditions, and avoid unsupported performance claims.
-- **Deliberate complexity.** Keep interfaces small, dependencies justified, and resource ownership explicit.
-- **Evidence over appearance.** Back engineering decisions with tests, reproducible results, and clear documentation.
+VantaCore develops systems software and infrastructure for environments where correctness, predictable resource use, and operational clarity matter.
 
-## Capabilities
+| Domain | Focus |
+|---|---|
+| **Systems & runtime** | Memory management, concurrency primitives, low-level execution |
+| **Storage & data** | Storage engines, indexing, write paths, recovery |
+| **Reliability** | Failure analysis, deterministic testing, fault containment |
+| **Developer infrastructure** | Diagnostics, observability, automation, build tooling |
+| **Payments & security** | Transaction infrastructure, validation, security-oriented components |
 
-Systems architecture · Low-level and performance-critical software · Storage and data infrastructure · Memory and concurrency primitives · Reliability engineering · Developer and observability tooling · Technical reviews
+## Engineering principles
 
-## Engagements
+- **Correctness before optimization.** Define invariants, contracts, and failure semantics first.
+- **Evidence before claims.** Publish reproducible tests and benchmark conditions.
+- **Explicit resource ownership.** Make allocation, concurrency, and lifecycle behavior inspectable.
+- **Failure is a normal operating condition.** Test interruption, malformed input, partial progress, and recovery.
+- **Small interfaces.** Keep dependencies and abstractions deliberate.
 
-Available for focused engineering work, implementation, architecture reviews, and reliability assessments.
+## Project map
 
-**Work inquiries:** [VantaCore Orders](https://github.com/vantacorehq/orders)  
-**Updates:** [@vantacorehq](https://x.com/vantacorehq)
+<p align="center">
+  <img src="assets/engineering-map.svg" alt="VantaCore engineering domains and workflow" width="100%">
+</p>
+
+Explore the [public repositories](https://github.com/vantacorehq?tab=repositories) for source code, implementation notes, tests, and release history.
+
+## Quality & security
+
+Changes are checked through GitHub Actions. The repository includes automated profile-asset validation and a Pages deployment workflow for the public engineering site.
+
+- [Security policy](SECURITY.md)
+- [Contribution guide](CONTRIBUTING.md)
+- [Engineering site](https://vantacorehq.github.io/)
+
+## Work with VantaCore
+
+Available for focused implementation, systems architecture, performance investigations, and reliability reviews.
+
+**Work inquiries:** [github.com/vantacorehq/orders](https://github.com/vantacorehq/orders)
 
 ---
 
-*VantaCore Systems — independent engineering, built around explicit guarantees.*
+<p align="center">
+  <sub>VANTACORE SYSTEMS · INDEPENDENT ENGINEERING · EXPLICIT GUARANTEES</sub>
+</p>
