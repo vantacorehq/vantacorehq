@@ -38,7 +38,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/engineering-stats.svg
           git commit -m "chore: refresh engineering activity"
-          git push
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Unable to publish refreshed statistics after three attempts." >&2
+          exit 1
 
   contribution-snake:
     runs-on: ubuntu-latest
