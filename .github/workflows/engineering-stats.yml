@@ -30,7 +30,7 @@ jobs:
         run: python .github/scripts/update_stats.py
       - name: Commit changed statistics
         run: |
-          if git diff --quiet -- assets/engineering-stats.svg; then
+          if [ -z "$(git status --porcelain -- assets/engineering-stats.svg)" ]; then
             echo "Statistics are unchanged."
             exit 0
           fi
