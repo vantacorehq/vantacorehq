@@ -6,6 +6,12 @@ VantaCore builds and reviews infrastructure where reliability is a design requir
 
 The work covers the engineering lifecycle: understanding constraints, designing the architecture, implementing critical components, testing adverse conditions, measuring real behavior, and documenting operational limits. The objective is software that can be inspected, reasoned about, and maintained — not merely code that passes a happy-path demo.
 
+## Engineering activity
+
+<!-- generated-stats:start -->
+![Engineering activity](./assets/engineering-stats.svg)
+<!-- generated-stats:end -->
+
 ## Engineering approach
 
 - **Correctness first.** Define invariants and observable guarantees before optimizing.
