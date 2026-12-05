@@ -12,12 +12,20 @@
 <p align="center">
   <a href="https://github.com/vantacorehq?tab=repositories">REPOSITORIES</a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/vantacorehq/vantacorehq/tree/main/observatory">BLACKBOX OBSERVATORY</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/vantacorehq/orders">ENGINEERING INQUIRIES</a>
   &nbsp;·&nbsp;
   <a href="https://x.com/vantacorehq">UPDATES</a>
 </p>
 
 ---
+
+## BLACKBOX / Systems Observatory
+
+An interactive, live index of the VantaCore engineering surface. Explore public projects, filter by language and activity, inspect aggregate repository telemetry, and use the built-in command interface.
+
+**[OPEN THE BLACKBOX OBSERVATORY ↗](https://github.com/vantacorehq/vantacorehq/tree/main/observatory)**
 
 ## Engineering activity
 
