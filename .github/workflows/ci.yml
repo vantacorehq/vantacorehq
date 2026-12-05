@@ -16,14 +16,14 @@ concurrency:
 
 jobs:
   validate:
-    name: Validate profile assets and site
+    name: Validate profile assets
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - name: Check out source
         uses: actions/checkout@v4
 
-      - name: Validate profile assets and interactive interfaces
+      - name: Validate profile content and SVG assets
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -33,10 +33,9 @@ jobs:
           readme = (root / "README.md").read_text(encoding="utf-8")
           required = [
               "assets/vantacore-header.svg",
+              "assets/profile-console.svg",
               "assets/engineering-map.svg",
               "assets/engineering-stats.svg",
-              "site/index.html",
-              "observatory/index.html",
               "SECURITY.md",
               "CONTRIBUTING.md",
           ]
@@ -48,19 +47,9 @@ jobs:
               ElementTree.parse(svg)
               print(f"valid SVG: {svg}")
 
-          if "VANTACORE" not in readme or "engineering-map.svg" not in readme:
-              raise SystemExit("Profile README is missing required brand content.")
-          if "BLACKBOX OBSERVATORY" not in readme:
-              raise SystemExit("Profile README is missing the BLACKBOX entry point.")
+          for marker in ("VANTACORE", "profile-console.svg", "engineering-map.svg", "Engineering principles"):
+              if marker not in readme:
+                  raise SystemExit(f"Profile README is missing required content: {marker}")
 
-          site = (root / "site/index.html").read_text(encoding="utf-8")
-          if "<title>" not in site or "VantaCore Systems" not in site:
-              raise SystemExit("Engineering site metadata is incomplete.")
-
-          observatory = (root / "observatory/index.html").read_text(encoding="utf-8")
-          for marker in ("VANTA//BLACKBOX", "command-form", "repo-grid", "api.github.com/users/vantacorehq"):
-              if marker not in observatory:
-                  raise SystemExit(f"Observatory is missing required interface marker: {marker}")
-
-          print("Profile, site, SVG, and observatory validation passed.")
+          print("Profile README and SVG assets validated successfully.")
           PY
