@@ -59,11 +59,11 @@ Explore the [public repositories](https://github.com/vantacorehq?tab=repositorie
 
 ## Quality & security
 
-Changes are checked through GitHub Actions. The repository includes automated profile-asset validation and a Pages deployment workflow for the public engineering site.
+Changes are checked through GitHub Actions. The repository includes automated profile-asset validation and a deployment workflow for the public engineering site.
 
 - [Security policy](SECURITY.md)
 - [Contribution guide](CONTRIBUTING.md)
-- [Engineering site](https://vantacorehq.github.io/)
+- [Engineering site source](site/)
 
 ## Work with VantaCore
 
