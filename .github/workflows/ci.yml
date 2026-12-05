@@ -1,10 +1,58 @@
-name: Basic CI
+name: Profile validation
+
 on:
   push:
-    branches: [ main, master ]
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-validation-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  verify:
+  validate:
+    name: Validate profile assets and site
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v7
-      - run: echo "Repository verified successfully"
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Validate SVG and HTML references
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          root = Path(".")
+          readme = (root / "README.md").read_text(encoding="utf-8")
+          required = [
+              "assets/vantacore-header.svg",
+              "assets/engineering-map.svg",
+              "assets/engineering-stats.svg",
+              "site/index.html",
+              "SECURITY.md",
+              "CONTRIBUTING.md",
+          ]
+          missing = [name for name in required if not (root / name).is_file()]
+          if missing:
+              raise SystemExit("Missing required profile files: " + ", ".join(missing))
+
+          for svg in (root / "assets").glob("*.svg"):
+              ElementTree.parse(svg)
+              print(f"valid SVG: {svg}")
+
+          if "VANTACORE" not in readme or "engineering-map.svg" not in readme:
+              raise SystemExit("Profile README is missing required brand content.")
+
+          html = (root / "site/index.html").read_text(encoding="utf-8")
+          if "<title>" not in html or "VantaCore Systems" not in html:
+              raise SystemExit("Engineering site metadata is incomplete.")
+
+          print("Profile validation passed.")
+          PY
