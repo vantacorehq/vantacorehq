@@ -12,6 +12,9 @@ The work covers the engineering lifecycle: understanding constraints, designing 
 ![Engineering activity](./assets/engineering-stats.svg)
 <!-- generated-stats:end -->
 
+![Contribution snake](https://raw.githubusercontent.com/vantacorehq/vantacorehq/output/contribution-snake.svg#gh-light-mode-only)
+![Contribution snake](https://raw.githubusercontent.com/vantacorehq/vantacorehq/output/contribution-snake-dark.svg#gh-dark-mode-only)
+
 ## Engineering approach
 
 - **Correctness first.** Define invariants and observable guarantees before optimizing.
