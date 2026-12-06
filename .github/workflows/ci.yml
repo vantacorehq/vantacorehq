@@ -23,6 +23,9 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
+      - name: Test portfolio statistics generator
+        run: python -m unittest discover -s .github/scripts -p 'test_*.py' -v
+
       - name: Validate README references and SVG structure
         run: |
           python - <<'PY'
