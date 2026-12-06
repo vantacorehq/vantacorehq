@@ -27,7 +27,7 @@
 
 VantaCore is an independent systems engineering practice focused on software whose behavior must remain understandable under load, failure, and constrained resources.
 
-The portfolio spans Rust, C, C++, Zig, Java, and Python. The common thread is not a language: it is explicit behavior, measurable trade-offs, and implementation details that can be inspected.
+The current portfolio spans Rust, Python, C++, and Zig. The common thread is not a language: it is explicit behavior, measurable trade-offs, and implementation details that can be inspected.
 
 ## Selected engineering
 
