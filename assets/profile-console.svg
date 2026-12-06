@@ -1,46 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
-<title id="title">VantaCore Systems Console</title>
-<desc id="desc">A dark engineering console showing VantaCore's systems domains, engineering pipeline, and operating principles.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">VantaCore Systems Architecture Atlas</title>
+<desc id="desc">Industrial engineering board showing six VantaCore technical domains, representative repositories, and a four-stage verification workflow.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111820"/><stop offset="1" stop-color="#070a0e"/></linearGradient>
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8d6937"/><stop offset=".5" stop-color="#e0b66d"/><stop offset="1" stop-color="#8d6937"/></linearGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26313a" stroke-width=".65" opacity=".55"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151a"/><stop offset=".55" stop-color="#090d11"/><stop offset="1" stop-color="#171c22"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#805a2b"/><stop offset=".5" stop-color="#e7c17c"/><stop offset="1" stop-color="#805a2b"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#87929e" stroke-opacity=".09" stroke-width=".7"/><circle r="1" fill="#d5a95e" fill-opacity=".22"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="520" rx="12" fill="url(#bg)"/>
-<rect width="1200" height="520" rx="12" fill="url(#grid)"/>
-<rect x="1" y="1" width="1198" height="518" rx="11" fill="none" stroke="#39434b"/>
-<path d="M0 68H1200" stroke="#39434b"/>
-<rect x="24" y="22" width="24" height="24" transform="rotate(45 36 34)" fill="none" stroke="#d5a65d" stroke-width="1.4"/>
-<path d="M31 34h10M36 29v10" stroke="#d5a65d"/>
-<text x="64" y="32" fill="#e6edf0" font-family="monospace" font-size="13" letter-spacing="3">VANTACORE</text>
-<text x="64" y="47" fill="#71808b" font-family="monospace" font-size="8" letter-spacing="2">SYSTEMS ENGINEERING / INTERNAL PROFILE CONSOLE</text>
-<text x="1172" y="36" text-anchor="end" fill="#d7ad6b" font-family="monospace" font-size="9" letter-spacing="1.5">PROFILE NODE 001</text>
-<circle cx="1092" cy="33" r="3.5" fill="#76c8bd" filter="url(#glow)"/>
-<text x="1104" y="36" fill="#8ca39f" font-family="monospace" font-size="8">STATIC SNAPSHOT</text>
-<text x="28" y="105" fill="#d5a65d" font-family="monospace" font-size="9" letter-spacing="2.5">01 / ENGINEERING SURFACE</text>
-<text x="28" y="145" fill="#edf1f2" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-1">BUILD THE <tspan fill="#d5a65d">UNSEEN</tspan> LAYER.</text>
-<text x="30" y="170" fill="#83919b" font-family="monospace" font-size="10">Correctness · Predictability · Measured performance · Explicit guarantees</text>
-<path d="M28 194H1172" stroke="#303b44"/>
-<text x="28" y="220" fill="#d5a65d" font-family="monospace" font-size="9" letter-spacing="2">02 / SYSTEM DOMAINS</text>
+<rect width="1200" height="600" rx="14" fill="url(#bg)"/><rect width="1200" height="600" rx="14" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="598" rx="13" fill="none" stroke="#46515c"/>
+<path d="M0 70H1200M0 548H1200" stroke="#46515c"/>
+<g transform="translate(30 23)"><path d="M0 13L13 0L26 13L13 26Z" fill="none" stroke="#d9ae69" stroke-width="1.5"/><path d="M7 13h12M13 7v12" stroke="#d9ae69"/><text x="42" y="12" fill="#f0f1f2" font-family="monospace" font-size="14" letter-spacing="3">VANTACORE / SYSTEMS ATLAS</text><text x="42" y="31" fill="#84909d" font-family="monospace" font-size="9" letter-spacing="2">ENGINEERING PORTFOLIO · ARCHITECTURE DOMAINS · SELECTED IMPLEMENTATIONS</text></g>
+<g font-family="monospace"><text x="1168" y="30" text-anchor="end" fill="#d6b06f" font-size="9" letter-spacing="1.4">PLATE 001 / REV 02</text><circle cx="1080" cy="48" r="3" fill="#8fc9b9" filter="url(#glow)"/><text x="1092" y="51" fill="#9aa8a7" font-size="8">PORTFOLIO INDEX</text></g>
+<text x="30" y="103" fill="#d7ad69" font-family="monospace" font-size="10" letter-spacing="2.5">01 / ENGINEERING DOMAINS</text>
+<text x="30" y="138" fill="#f0f1f2" font-family="Arial,sans-serif" font-size="29" font-weight="700">BUILD THE LAYERS THAT MAKE SYSTEMS HOLD.</text>
+<text x="32" y="162" fill="#8f9ba7" font-family="monospace" font-size="10">Explicit ownership · Bounded resources · Deterministic behavior · Verifiable failure semantics</text>
 <g font-family="monospace">
-  <g><rect x="28" y="238" width="214" height="100" rx="4" fill="#0d1319" stroke="#46505a"/><path d="M28 238h214" stroke="#d5a65d" stroke-width="2"/><text x="44" y="265" fill="#e4bd7c" font-size="11">MEMORY / RUNTIME</text><text x="44" y="286" fill="#83919b" font-size="9">Allocation · Concurrency</text><text x="44" y="302" fill="#83919b" font-size="9">Execution · Ownership</text><text x="44" y="323" fill="#586873" font-size="8">DOMAIN 01</text></g>
-  <g><rect x="258" y="238" width="214" height="100" rx="4" fill="#0d1319" stroke="#46505a"/><path d="M258 238h214" stroke="#d5a65d" stroke-width="2"/><text x="274" y="265" fill="#e4bd7c" font-size="11">STORAGE / DATA</text><text x="274" y="286" fill="#83919b" font-size="9">Indexes · Write paths</text><text x="274" y="302" fill="#83919b" font-size="9">Consistency · Recovery</text><text x="274" y="323" fill="#586873" font-size="8">DOMAIN 02</text></g>
-  <g><rect x="488" y="238" width="214" height="100" rx="4" fill="#0d1319" stroke="#46505a"/><path d="M488 238h214" stroke="#76c8bd" stroke-width="2"/><text x="504" y="265" fill="#9bd2cb" font-size="11">RELIABILITY</text><text x="504" y="286" fill="#83919b" font-size="9">Fault injection · Testing</text><text x="504" y="302" fill="#83919b" font-size="9">Failure · Recovery</text><text x="504" y="323" fill="#586873" font-size="8">DOMAIN 03</text></g>
-  <g><rect x="718" y="238" width="214" height="100" rx="4" fill="#0d1319" stroke="#46505a"/><path d="M718 238h214" stroke="#76c8bd" stroke-width="2"/><text x="734" y="265" fill="#9bd2cb" font-size="11">INFRA / TOOLING</text><text x="734" y="286" fill="#83919b" font-size="9">Diagnostics · Automation</text><text x="734" y="302" fill="#83919b" font-size="9">Observability · Builds</text><text x="734" y="323" fill="#586873" font-size="8">DOMAIN 04</text></g>
-  <g><rect x="948" y="238" width="224" height="100" rx="4" fill="#0d1319" stroke="#46505a"/><path d="M948 238h224" stroke="#d5a65d" stroke-width="2"/><text x="964" y="265" fill="#e4bd7c" font-size="11">PAYMENTS / SECURITY</text><text x="964" y="286" fill="#83919b" font-size="9">Transactions · Validation</text><text x="964" y="302" fill="#83919b" font-size="9">Integrity · Threat modeling</text><text x="964" y="323" fill="#586873" font-size="8">DOMAIN 05</text></g>
+<g><rect x="30" y="190" width="352" height="108" rx="5" fill="#10171d" stroke="#56616c"/><path d="M30 190h352" stroke="#d5a75e" stroke-width="2"/><text x="48" y="217" fill="#e4bd7b" font-size="12">01 / MEMORY &amp; RUNTIME</text><text x="48" y="242" fill="#a8b2bd" font-size="10">Allocation · Concurrency · Ownership</text><text x="48" y="266" fill="#71808d" font-size="9">vanta-alloc · epoch-map · zig-ringbuf</text><path d="M350 213v62m-9-9 9 9 9-9" stroke="#d5a75e" fill="none" opacity=".7"/></g>
+<g><rect x="424" y="190" width="352" height="108" rx="5" fill="#10171d" stroke="#56616c"/><path d="M424 190h352" stroke="#d5a75e" stroke-width="2"/><text x="442" y="217" fill="#e4bd7b" font-size="12">02 / STORAGE &amp; DATA</text><text x="442" y="242" fill="#a8b2bd" font-size="10">Write paths · Indexing · Recovery</text><text x="442" y="266" fill="#71808d" font-size="9">nexus-wal · folio · pageclock</text><path d="M744 213v62m-9-9 9 9 9-9" stroke="#d5a75e" fill="none" opacity=".7"/></g>
+<g><rect x="818" y="190" width="352" height="108" rx="5" fill="#10171d" stroke="#56616c"/><path d="M818 190h352" stroke="#79bfb5" stroke-width="2"/><text x="836" y="217" fill="#9bd4ca" font-size="12">03 / OBSERVABILITY</text><text x="836" y="242" fill="#a8b2bd" font-size="10">Kernel telemetry · Flows · Diagnostics</text><text x="836" y="266" fill="#71808d" font-size="9">netscope</text><path d="M1138 213v62m-9-9 9 9 9-9" stroke="#79bfb5" fill="none" opacity=".7"/></g>
+<g><rect x="30" y="316" width="352" height="108" rx="5" fill="#10171d" stroke="#56616c"/><path d="M30 316h352" stroke="#79bfb5" stroke-width="2"/><text x="48" y="343" fill="#9bd4ca" font-size="12">04 / RELIABILITY</text><text x="48" y="368" fill="#a8b2bd" font-size="10">Fault models · Invariants · Recovery</text><text x="48" y="392" fill="#71808d" font-size="9">faultline · nexus-wal</text><path d="M350 339v62m-9-9 9 9 9-9" stroke="#79bfb5" fill="none" opacity=".7"/></g>
+<g><rect x="424" y="316" width="352" height="108" rx="5" fill="#10171d" stroke="#56616c"/><path d="M424 316h352" stroke="#d5a75e" stroke-width="2"/><text x="442" y="343" fill="#e4bd7b" font-size="12">05 / SECURITY &amp; PAYMENTS</text><text x="442" y="368" fill="#a8b2bd" font-size="10">Data boundaries · Integrity · Validation</text><text x="442" y="392" fill="#71808d" font-size="9">RedactProxy · payhook</text><path d="M744 339v62m-9-9 9 9 9-9" stroke="#d5a75e" fill="none" opacity=".7"/></g>
+<g><rect x="818" y="316" width="352" height="108" rx="5" fill="#10171d" stroke="#56616c"/><path d="M818 316h352" stroke="#d5a75e" stroke-width="2"/><text x="836" y="343" fill="#e4bd7b" font-size="12">06 / ALGORITHMS &amp; FORMATS</text><text x="836" y="368" fill="#a8b2bd" font-size="10">Compression · Optimization · Structures</text><text x="836" y="392" fill="#71808d" font-size="9">zwrap · gridlock · radix</text><path d="M1138 339v62m-9-9 9 9 9-9" stroke="#d5a75e" fill="none" opacity=".7"/></g>
 </g>
-<text x="28" y="376" fill="#d5a65d" font-family="monospace" font-size="9" letter-spacing="2">03 / ENGINEERING PIPELINE</text>
-<g font-family="monospace" font-size="10">
-  <rect x="28" y="394" width="250" height="55" rx="3" fill="#111921" stroke="#46505a"/><text x="45" y="417" fill="#e5bd7c">01  DEFINE INVARIANTS</text><text x="45" y="434" fill="#788994" font-size="8">Contracts / boundaries / failure modes</text>
-  <path d="M281 421h22m-6 -5 6 5 -6 5" fill="none" stroke="url(#gold)" stroke-width="1.3"/>
-  <rect x="310" y="394" width="250" height="55" rx="3" fill="#111921" stroke="#46505a"/><text x="327" y="417" fill="#e5bd7c">02  IMPLEMENT</text><text x="327" y="434" fill="#788994" font-size="8">Small interfaces / explicit ownership</text>
-  <path d="M563 421h22m-6 -5 6 5 -6 5" fill="none" stroke="url(#gold)" stroke-width="1.3"/>
-  <rect x="592" y="394" width="250" height="55" rx="3" fill="#111921" stroke="#46505a"/><text x="609" y="417" fill="#9bd2cb">03  VERIFY</text><text x="609" y="434" fill="#788994" font-size="8">Tests / benchmarks / adversarial cases</text>
-  <path d="M845 421h22m-6 -5 6 5 -6 5" fill="none" stroke="url(#gold)" stroke-width="1.3"/>
-  <rect x="874" y="394" width="298" height="55" rx="3" fill="#111921" stroke="#46505a"/><text x="891" y="417" fill="#9bd2cb">04  DOCUMENT EVIDENCE</text><text x="891" y="434" fill="#788994" font-size="8">Reproducible results / known limitations</text>
+<text x="30" y="462" fill="#d7ad69" font-family="monospace" font-size="10" letter-spacing="2.5">02 / ENGINEERING CONTROL LOOP</text>
+<g font-family="monospace">
+<rect x="30" y="480" width="258" height="48" rx="4" fill="#171e25" stroke="#53606b"/><text x="46" y="500" fill="#e7c17b" font-size="10">01  SPECIFY</text><text x="46" y="516" fill="#84929e" font-size="8">Invariants / constraints / contracts</text>
+<path d="M291 504h18m-5-5 5 5-5 5" fill="none" stroke="url(#gold)" stroke-width="1.4"/>
+<rect x="316" y="480" width="258" height="48" rx="4" fill="#171e25" stroke="#53606b"/><text x="332" y="500" fill="#e7c17b" font-size="10">02  IMPLEMENT</text><text x="332" y="516" fill="#84929e" font-size="8">Ownership / bounded behavior</text>
+<path d="M577 504h18m-5-5 5 5-5 5" fill="none" stroke="url(#gold)" stroke-width="1.4"/>
+<rect x="602" y="480" width="258" height="48" rx="4" fill="#171e25" stroke="#53606b"/><text x="618" y="500" fill="#9bd4ca" font-size="10">03  VERIFY</text><text x="618" y="516" fill="#84929e" font-size="8">Tests / stress / benchmarks</text>
+<path d="M863 504h18m-5-5 5 5-5 5" fill="none" stroke="url(#gold)" stroke-width="1.4"/>
+<rect x="888" y="480" width="282" height="48" rx="4" fill="#171e25" stroke="#53606b"/><text x="904" y="500" fill="#9bd4ca" font-size="10">04  EXPOSE EVIDENCE</text><text x="904" y="516" fill="#84929e" font-size="8">Results / limits / reproducibility</text>
 </g>
-<path d="M28 472H1172" stroke="#303b44"/>
-<text x="28" y="494" fill="#667681" font-family="monospace" font-size="8" letter-spacing="1.3">NO DECORATIVE METRICS. NO UNSUPPORTED CLAIMS. ENGINEERING FIRST.</text>
-<text x="1172" y="494" text-anchor="end" fill="#d5a65d" font-family="monospace" font-size="8" letter-spacing="1.2">VANTACORE SYSTEMS / END OF FRAME</text>
+<text x="30" y="577" fill="#73808c" font-family="monospace" font-size="8.5" letter-spacing="1.1">NO DECORATIVE METRICS / NO IMPLIED GUARANTEES / SOURCE CODE IS THE SPECIFICATION</text><text x="1170" y="577" text-anchor="end" fill="#d5ad69" font-family="monospace" font-size="8.5" letter-spacing="1.1">VANTACORE SYSTEMS</text>
 </svg>
