@@ -17,4 +17,4 @@ Include:
 2. How the change was checked.
 3. Any visible impact on the profile or engineering site.
 
-The profile validation workflow must pass before a change is considered ready.
+Run the offline profile tooling tests before submitting a change:\n\n```bash\npython -m unittest discover -s .github/scripts -p 'test_*.py' -v\n```\n\nThe profile validation workflow must pass before a change is considered ready.
