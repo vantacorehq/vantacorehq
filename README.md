@@ -10,22 +10,58 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vantacorehq?tab=repositories">REPOSITORIES</a>
+  <a href="https://github.com/vantacorehq?tab=repositories">SOURCE & REPOSITORIES</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/vantacorehq/orders">ENGINEERING INQUIRIES</a>
+  <a href="https://github.com/vantacorehq/orders">PAID ENGINEERING INQUIRIES</a>
   &nbsp;·&nbsp;
-  <a href="https://x.com/vantacorehq">UPDATES</a>
+  <a href="https://x.com/vantacorehq">ENGINEERING NOTES</a>
 </p>
 
 ---
 
-## VantaCore / Systems Console
+## Systems console
 
 <p align="center">
-  <img src="assets/profile-console.svg" alt="VantaCore Systems Console: engineering domains, pipeline, and principles" width="100%">
+  <img src="assets/profile-console.svg" alt="VantaCore engineering console showing domains, workflow, and operating principles" width="100%">
 </p>
 
-A compact map of the engineering surface: the systems we work on, the constraints that shape them, and the verification path expected before implementation is considered complete.
+VantaCore is an independent systems engineering practice focused on software whose behavior must remain understandable under load, failure, and constrained resources.
+
+The portfolio spans Rust, C, C++, Zig, Java, and Python. The common thread is not a language: it is explicit behavior, measurable trade-offs, and implementation details that can be inspected.
+
+## Selected engineering
+
+A focused entry point into the current portfolio. Each project links to its source, tests, and implementation notes.
+
+| System | Engineering focus | Implementation |
+|---|---|---|
+| [**netscope**](https://github.com/vantacorehq/netscope) | Kernel-level network visibility: packet accounting, flow tracking, and process correlation | Rust · eBPF |
+| [**epoch-map**](https://github.com/vantacorehq/epoch-map) | Fixed-capacity concurrent map with explicit slot states, guarded access, and reclamation | Rust · no_std |
+| [**nexus-wal**](https://github.com/vantacorehq/nexus-wal) | Write-ahead logging, bounded record decoding, recovery, and torn-tail handling | Rust · storage |
+| [**RedactProxy**](https://github.com/vantacorehq/RedactProxy) | Policy-driven PII and secret filtering across HTTP and streaming responses | Python · security |
+| [**zwrap**](https://github.com/vantacorehq/zwrap) | Zero-dependency DEFLATE, zlib, and gzip encoding/decoding with malformed-stream validation | Rust · compression |
+| [**gridlock**](https://github.com/vantacorehq/gridlock) | Deterministic liquidity clearing with constrained payment selection and an optimization objective | Systems · algorithms |
+
+These are engineering projects, not claims of universal suitability. Read each repository's scope, guarantees, test coverage, and documented limitations before integrating it.
+
+## Engineering surface
+
+| Domain | Problems addressed |
+|---|---|
+| **Systems & runtime** | Allocation, memory ownership, concurrency, bounded execution |
+| **Storage & data** | WAL design, indexes, write paths, consistency, recovery |
+| **Reliability** | Fault injection, failure semantics, deterministic verification |
+| **Observability & tooling** | Kernel telemetry, diagnostics, automation, build infrastructure |
+| **Payments & security** | Transaction integrity, validation, privacy boundaries, threat-aware design |
+| **Algorithms** | Resource-constrained optimization, data structures, compression |
+
+## Engineering method
+
+1. **Specify invariants.** Define ownership, state transitions, limits, and failure behavior before optimizing.
+2. **Implement explicit contracts.** Keep interfaces narrow and resource lifecycles inspectable.
+3. **Attack edge cases.** Exercise malformed input, exhaustion, concurrency, interruption, and partial progress.
+4. **Measure reproducibly.** Publish benchmark setup and distinguish measured results from design targets.
+5. **Document boundaries.** State what a system guarantees, what it does not, and where it should not be used.
 
 ## Engineering activity
 
@@ -34,49 +70,29 @@ A compact map of the engineering surface: the systems we work on, the constraint
 <!-- generated-stats:end -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vantacorehq/vantacorehq/output/contribution-snake-dark.svg" alt="Contribution activity" width="100%">
+  <img src="https://raw.githubusercontent.com/vantacorehq/vantacorehq/output/contribution-snake-dark.svg" alt="Contribution activity over time" width="100%">
 </p>
-
-## What we build
-
-VantaCore develops systems software and infrastructure for environments where correctness, predictable resource use, and operational clarity matter.
-
-| Domain | Focus |
-|---|---|
-| **Systems & runtime** | Memory management, concurrency primitives, low-level execution |
-| **Storage & data** | Storage engines, indexing, write paths, recovery |
-| **Reliability** | Failure analysis, deterministic testing, fault containment |
-| **Developer infrastructure** | Diagnostics, observability, automation, build tooling |
-| **Payments & security** | Transaction infrastructure, validation, security-oriented components |
-
-## Engineering principles
-
-- **Correctness before optimization.** Define invariants, contracts, and failure semantics first.
-- **Evidence before claims.** Publish reproducible tests and benchmark conditions.
-- **Explicit resource ownership.** Make allocation, concurrency, and lifecycle behavior inspectable.
-- **Failure is a normal operating condition.** Test interruption, malformed input, partial progress, and recovery.
-- **Small interfaces.** Keep dependencies and abstractions deliberate.
 
 ## Project map
 
 <p align="center">
-  <img src="assets/engineering-map.svg" alt="VantaCore engineering domains and workflow" width="100%">
+  <img src="assets/engineering-map.svg" alt="VantaCore engineering domains connected by a common verification workflow" width="100%">
 </p>
 
-Explore the [public repositories](https://github.com/vantacorehq?tab=repositories) for source code, implementation notes, tests, and release history.
+Browse the [complete repository index](https://github.com/vantacorehq?tab=repositories) for source code, test suites, benchmarks, design notes, and release history.
 
-## Quality & security
+## Quality and security
 
-Changes are checked through GitHub Actions, including automated validation of the profile assets.
+Profile assets and repository changes are checked with GitHub Actions. Individual projects maintain their own build, test, and security requirements; a passing profile check is not a substitute for project-level verification.
 
 - [Security policy](SECURITY.md)
 - [Contribution guide](CONTRIBUTING.md)
 
-## Work with VantaCore
+## Engineering inquiries
 
-Available for focused implementation, systems architecture, performance investigations, and reliability reviews.
+Available work includes focused systems implementation, architecture reviews, performance investigations, and reliability engineering.
 
-**Work inquiries:** [github.com/vantacorehq/orders](https://github.com/vantacorehq/orders)
+For a scoped request, include the problem, operating environment, constraints, expected behavior, and budget through the [engineering inquiry repository](https://github.com/vantacorehq/orders).
 
 ---
 
