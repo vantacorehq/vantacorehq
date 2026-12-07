@@ -18,6 +18,9 @@ jobs:
   validate:
     name: Validate profile content and assets
     runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
     strategy:
       fail-fast: false
       matrix:
@@ -32,6 +35,10 @@ jobs:
             os: ubuntu-latest
           - python-version: "3.13"
             os: ubuntu-latest
+          - python-version: "3.12"
+            os: windows-latest
+          - python-version: "3.12"
+            os: macos-latest
     timeout-minutes: 5
     steps:
       - name: Check out source
