@@ -1,36 +1,39 @@
-<p align="center">
-  <a href="https://github.com/vantacorehq?tab=repositories">PROJECTS</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/vantacorehq/orders">ENGINEERING INQUIRIES</a>
-  &nbsp;·&nbsp;
-  <a href="https://x.com/vantacorehq">X</a>
-</p>
+<div align="center">
 
-VantaCore builds low-level software for systems where correctness, predictable resource use, and failure behavior are first-class engineering requirements.
+# VANTACORE
 
-## Selected systems
+**SYSTEMS ENGINEERING** &nbsp;·&nbsp; **RUST** &nbsp;·&nbsp; **INFRASTRUCTURE**
 
-**[NetScope](https://github.com/vantacorehq/netscope)**  
-Linux network observability through cgroup/skb eBPF, process correlation, and Prometheus telemetry.
+[PROJECTS](https://github.com/vantacorehq?tab=repositories) &nbsp;/&nbsp; [ENGINEERING INQUIRIES](https://github.com/vantacorehq/orders) &nbsp;/&nbsp; [X](https://x.com/vantacorehq)
 
-**[NEXUS-WAL](https://github.com/vantacorehq/nexus-wal)**  
-Append-only write-ahead logging, explicit durability barriers, and deterministic crash recovery.
-
-**[epoch-map](https://github.com/vantacorehq/epoch-map)**  
-Fixed-capacity concurrent indexing in safe Rust, with reader pinning and quiescent reclamation.
-
-**[Folio](https://github.com/vantacorehq/folio)**  
-An append-only double-entry journal with exact minor-unit accounting and idempotent writes.
-
-**[GRIDLOCK](https://github.com/vantacorehq/gridlock)**  
-Liquidity-saving RTGS settlement using deterministic, all-or-nothing payment batches.
-
-**[ANCHOR](https://github.com/vantacorehq/anchor)**  
-SHA-256 file-integrity baselines, parallel scanning, and live drift detection.
+</div>
 
 ---
 
-<p align="center">
-  <strong>Implementation over claims.</strong><br>
-  <a href="https://github.com/vantacorehq/orders">Discuss a systems engineering engagement</a>
-</p>
+## SELECTED WORK
+
+**[NetScope](https://github.com/vantacorehq/netscope)**  
+<sub>LINUX NETWORK OBSERVABILITY · eBPF</sub>
+
+**[NEXUS-WAL](https://github.com/vantacorehq/nexus-wal)**  
+<sub>WRITE-AHEAD LOGGING · CRASH RECOVERY</sub>
+
+**[epoch-map](https://github.com/vantacorehq/epoch-map)**  
+<sub>CONCURRENT DATA STRUCTURES · no_std</sub>
+
+**[Folio](https://github.com/vantacorehq/folio)**  
+<sub>FINANCIAL JOURNAL · DURABILITY</sub>
+
+**[GRIDLOCK](https://github.com/vantacorehq/gridlock)**  
+<sub>PAYMENT SETTLEMENT · OPTIMIZATION</sub>
+
+**[ANCHOR](https://github.com/vantacorehq/anchor)**  
+<sub>FILE INTEGRITY · SECURITY</sub>
+
+---
+
+<div align="center">
+
+[WORK WITH VANTACORE](https://github.com/vantacorehq/orders) &nbsp;·&nbsp; [SECURITY](SECURITY.md)
+
+</div>
