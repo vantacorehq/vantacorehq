@@ -41,24 +41,18 @@ jobs:
 
           required_markers = (
               "VANTACORE",
-              "What VantaCore builds",
-              "Selected systems",
-              "Engineering principles",
-              "Portfolio activity",
-              "Work with VantaCore",
+              "Independent systems engineering",
+              "Selected work",
+              "Engineering inquiries",
               "SECURITY.md",
-              "CONTRIBUTING.md",
           )
           missing_markers = [marker for marker in required_markers if marker not in readme]
           if missing_markers:
               raise SystemExit("README missing required sections: " + ", ".join(missing_markers))
 
           required_files = (
-              "assets/vantacore-header.svg",
-              "assets/profile-console.svg",
               "assets/engineering-stats.svg",
               "SECURITY.md",
-              "CONTRIBUTING.md",
           )
           missing_files = [name for name in required_files if not (root / name).is_file()]
           if missing_files:
