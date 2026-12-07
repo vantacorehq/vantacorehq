@@ -1,1 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="t d"><title id="t">VantaCore Systems</title><desc id="d">Obsidian identity plate, precision-machined amber geometric core and VantaCore wordmark.</desc><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07090b"/><stop offset=".5" stop-color="#14191d"/><stop offset="1" stop-color="#080a0c"/></linearGradient><linearGradient id="au" x2="1" y2="1"><stop stop-color="#78542e"/><stop offset=".35" stop-color="#f0d49b"/><stop offset=".7" stop-color="#9b713c"/><stop offset="1" stop-color="#e2bd78"/></linearGradient><radialGradient id="halo"><stop stop-color="#c18e49" stop-opacity=".24"/><stop offset="1" stop-color="#c18e49" stop-opacity="0"/></radialGradient><pattern id="g" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#aab4be" stroke-opacity=".045"/></pattern><filter id="blur"><feGaussianBlur stdDeviation="32"/></filter><clipPath id="c"><rect width="1600" height="560" rx="18"/></clipPath></defs><g clip-path="url(#c)"><rect width="1600" height="560" fill="url(#bg)"/><rect width="1600" height="560" fill="url(#g)"/><path d="M0 94H1600M0 466H1600M70 0V560M1530 0V560" stroke="#aeb8c0" stroke-opacity=".12"/><path d="M70 94H590M70 466H760" stroke="#c69b5c" stroke-opacity=".4"/><g fill="#9ca6af" font-family="monospace" font-size="11" letter-spacing="2.4"><text x="72" y="64">V / C     SYSTEMS DIVISION</text><text x="1528" y="64" text-anchor="end">INDEPENDENT ENGINEERING / EST. 2024</text><text x="72" y="505">RUNTIME · STORAGE · RELIABILITY · OBSERVABILITY</text><text x="1528" y="505" text-anchor="end">SOURCE-LED / EVIDENCE-DRIVEN</text></g><g transform="translate(1190 280)"><circle r="255" fill="url(#halo)" filter="url(#blur)"/><circle r="205" fill="none" stroke="#c69b5c" stroke-opacity=".2"/><circle r="184" fill="none" stroke="url(#au)" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="1 7"/><circle r="158" fill="none" stroke="#aab4be" stroke-opacity=".2"/><circle r="138" fill="none" stroke="url(#au)" stroke-width="5" stroke-dasharray="190 24 48 24"/><circle r="119" fill="#0b0e11" stroke="#d1aa6b" stroke-opacity=".4"/><path d="M0-112L97-56V56L0 112L-97 56V-56Z M0-84L72-42V42L0 84L-72 42V-42Z" fill="none" stroke="url(#au)" stroke-width="2"/><path d="M0-112V-84M97-56L72-42M97 56L72 42M0 112V84M-97 56L-72 42M-97-56L-72-42M-38 0H38M0-38V38" stroke="#e3c184" stroke-width="2"/><circle r="22" fill="#b48343" fill-opacity=".18" stroke="url(#au)"/><circle r="7" fill="url(#au)"/><g stroke="#d5ae70" stroke-width="2"><path d="M0-220v-16M0 220v16M-220 0h-16M220 0h16"/></g><text x="0" y="-254" text-anchor="middle" fill="#9ca6af" font-family="monospace" font-size="9" letter-spacing="2">CORE / 01</text></g><g font-family="Arial,Helvetica,sans-serif"><text x="112" y="190" fill="#d2aa6c" font-family="monospace" font-size="14" letter-spacing="5">INDEPENDENT SYSTEMS ENGINEERING</text><text x="104" y="300" fill="#f0f1f2" font-size="100" font-weight="700">VANTACORE</text><text x="112" y="354" fill="#b8c0c8" font-family="monospace" font-size="23" letter-spacing="12">SYSTEMS</text><path d="M112 390H760" stroke="url(#au)" stroke-width="2"/><text x="112" y="426" fill="#a0aab4" font-family="monospace" font-size="13" letter-spacing="2.5">BUILDING SOFTWARE THAT HOLDS UNDER PRESSURE.</text></g><path d="M810 128V432" stroke="#c69b5c" stroke-opacity=".18" stroke-dasharray="2 9"/><rect x="1" y="1" width="1598" height="558" rx="17" fill="none" stroke="#626b72" stroke-opacity=".45"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">VantaCore Systems</title>
+<desc id="desc">Minimal obsidian and brushed-gold identity for an independent systems engineering studio.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#080a0c"/><stop offset=".52" stop-color="#111519"/><stop offset="1" stop-color="#080a0c"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#806039"/><stop offset=".42" stop-color="#e5c58b"/><stop offset=".72" stop-color="#a77b43"/><stop offset="1" stop-color="#ead3a6"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop stop-color="#bd8d50" stop-opacity=".19"/><stop offset="1" stop-color="#bd8d50" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M48 0H0V48" fill="none" stroke="#c4ccd2" stroke-opacity=".035"/>
+  </pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+</defs>
+<rect width="1600" height="520" fill="url(#background)"/>
+<rect width="1600" height="520" fill="url(#grid)"/>
+<path d="M64 72H1536M64 448H1536" stroke="#b4bec7" stroke-opacity=".13"/>
+<path d="M64 72H420M64 448H580" stroke="url(#gold)" stroke-opacity=".75"/>
+<g fill="#89939d" font-family="monospace" font-size="10" letter-spacing="2.6">
+  <text x="66" y="49">V / C — SYSTEMS ENGINEERING</text>
+  <text x="1534" y="49" text-anchor="end">INDEPENDENT · SOURCE-LED · EVIDENCE-DRIVEN</text>
+  <text x="66" y="482">RUNTIME / STORAGE / CONCURRENCY / OBSERVABILITY</text>
+  <text x="1534" y="482" text-anchor="end">VANTACORE SYSTEMS</text>
+</g>
+<g transform="translate(1210 260)">
+  <circle r="232" fill="url(#glow)" filter="url(#soft)"/>
+  <circle r="184" fill="none" stroke="#a9b3bc" stroke-opacity=".12"/>
+  <circle r="165" fill="none" stroke="url(#gold)" stroke-width="1.4" stroke-dasharray="2 9" opacity=".85"/>
+  <circle r="139" fill="none" stroke="#a9b3bc" stroke-opacity=".22" stroke-width="1"/>
+  <circle r="116" fill="none" stroke="url(#gold)" stroke-width="4" stroke-dasharray="178 34 42 34"/>
+  <path d="M0-96L83-48V48L0 96L-83 48V-48Z" fill="#0a0d10" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M0-68L59-34V34L0 68L-59 34V-34Z" fill="none" stroke="#d7b77f" stroke-opacity=".8"/>
+  <path d="M-83-48L-59-34M83-48L59-34M83 48L59 34M-83 48L-59 34M0-96V-68M0 96V68" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M-28 0H28M0-28V28" stroke="#e7ca95" stroke-opacity=".7"/>
+  <circle r="10" fill="url(#gold)"/>
+  <g stroke="#d6b77f" stroke-width="1.5"><path d="M0-205v-15M0 205v15M-205 0h-15M205 0h15"/></g>
+  <text x="0" y="-238" fill="#8c969f" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">CORE / 01</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="112" y="176" fill="#d6b77f" font-family="monospace" font-size="13" letter-spacing="4.5">INDEPENDENT SYSTEMS ENGINEERING</text>
+  <text x="104" y="280" fill="#f1f2f3" font-size="91" font-weight="700" letter-spacing="-2">VANTACORE</text>
+  <text x="112" y="331" fill="#aeb8c1" font-family="monospace" font-size="20" letter-spacing="10">SYSTEMS</text>
+  <path d="M112 366H760" stroke="url(#gold)" stroke-width="1.5"/>
+  <text x="112" y="402" fill="#a1abb5" font-family="monospace" font-size="12" letter-spacing="2">BUILDING SOFTWARE THAT HOLDS UNDER PRESSURE.</text>
+</g>
+<path d="M840 118V402" stroke="#c69b5c" stroke-opacity=".18" stroke-dasharray="2 8"/>
+<rect x="1" y="1" width="1598" height="518" fill="none" stroke="#5c666e" stroke-opacity=".5"/>
+</svg>
