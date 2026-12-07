@@ -41,11 +41,11 @@ jobs:
 
           required_markers = (
               "VANTACORE",
-              "Systems console",
-              "Selected engineering",
-              "Engineering surface",
-              "Engineering method",
-              "Engineering inquiries",
+              "What VantaCore builds",
+              "Selected systems",
+              "Engineering principles",
+              "Portfolio activity",
+              "Work with VantaCore",
               "SECURITY.md",
               "CONTRIBUTING.md",
           )
@@ -56,7 +56,6 @@ jobs:
           required_files = (
               "assets/vantacore-header.svg",
               "assets/profile-console.svg",
-              "assets/engineering-map.svg",
               "assets/engineering-stats.svg",
               "SECURITY.md",
               "CONTRIBUTING.md",
