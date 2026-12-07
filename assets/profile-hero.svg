@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="t d">
+<title id="t">VantaCore Systems — independent systems engineering</title><desc id="d">An abstract precision-engineered black and brass composition representing memory, storage, concurrency, and observability.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070807"/><stop offset=".55" stop-color="#171611"/><stop offset="1" stop-color="#080908"/></linearGradient><linearGradient id="gold" x2="1"><stop stop-color="#6c522e"/><stop offset=".5" stop-color="#e0c48c"/><stop offset="1" stop-color="#80633c"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c8b58d" stroke-opacity=".045"/></pattern></defs>
+<rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#grid)"/>
+<path d="M64 42H1536M64 478H1536" stroke="#846d48" stroke-opacity=".55"/>
+<g fill="#b8a27a" font-family="monospace" font-size="12" letter-spacing="4"><text x="80" y="82">VANTACORE SYSTEMS</text><text x="1520" y="82" text-anchor="end">INDEPENDENT SYSTEMS ENGINEERING</text></g>
+<text x="76" y="236" fill="#f1eee6" font-family="Arial,sans-serif" font-size="104" font-weight="700" letter-spacing="-5">VANTACORE</text>
+<text x="84" y="290" fill="#b9ad96" font-family="monospace" font-size="18" letter-spacing="3">SYSTEMS BUILT AROUND CORRECTNESS.</text>
+<path d="M84 326H700" stroke="url(#gold)" stroke-width="2"/>
+<g fill="#9c8968" font-family="monospace" font-size="11" letter-spacing="2"><text x="84" y="362">MEMORY</text><text x="230" y="362">STORAGE</text><text x="370" y="362">CONCURRENCY</text><text x="590" y="362">OBSERVABILITY</text></g>
+<g transform="translate(920 112)" fill="none" stroke="url(#gold)">
+ <path d="M0 128H520M260 0V256M82 38L438 218M438 38L82 218" stroke-opacity=".38"/>
+ <path d="M260 22L366 84V206L260 268L154 206V84Z" stroke-width="2"/>
+ <path d="M260 60L332 101V189L260 230L188 189V101Z" stroke-width="1.5"/>
+ <path d="M260 96L300 119V171L260 194L220 171V119Z" stroke-width="2"/>
+ <circle cx="260" cy="145" r="12" fill="#d9bd85" fill-opacity=".16" stroke-width="2"/>
+ <path d="M0 128H154M366 128H520M260 0V60M260 230V290" stroke-width="2"/>
+ <g fill="#d9bd85" stroke="none"><circle cx="0" cy="128" r="4"/><circle cx="520" cy="128" r="4"/><circle cx="260" cy="0" r="4"/><circle cx="260" cy="290" r="4"/></g>
+</g>
+<text x="84" y="444" fill="#746a57" font-family="monospace" font-size="10" letter-spacing="2">RUST · STORAGE ENGINES · DATA STRUCTURES · LINUX OBSERVABILITY</text>
+</svg>
