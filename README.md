@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="assets/profile-hero.svg" alt="VantaCore Systems — independent systems engineering" width="100%">
-</p>
-
-<p align="center">
   <a href="https://github.com/vantacorehq?tab=repositories">PROJECTS</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/vantacorehq/orders">ENGINEERING INQUIRIES</a>
