@@ -95,6 +95,8 @@ For an effective first discussion, include the affected system, operating enviro
 
 **[Open an engineering inquiry](https://github.com/vantacorehq/orders)**
 
+[Security policy](SECURITY.md) · [Contribution guidelines](CONTRIBUTING.md)
+
 ---
 
 <p align="center"><sub>VANTACORE SYSTEMS · SOURCE-LED · EVIDENCE-DRIVEN</sub></p>
