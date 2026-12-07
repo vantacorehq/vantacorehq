@@ -16,38 +16,54 @@ The portfolio spans **runtime systems, storage, concurrency, observability, reli
 
 ## Selected systems
 
-A focused index of representative work. Open each repository for its implementation, tests, benchmarks and documented guarantees.
+A curated cross-section of the portfolio. Each entry links to its source, implementation notes and verification details.
 
 <table>
 <tr><td width="50%" valign="top">
 
-**[netscope](https://github.com/vantacorehq/netscope)**
+**[NetScope](https://github.com/vantacorehq/netscope)**
 
-Kernel-level network observability: packet and flow visibility with process-aware context.
+Linux network observability built around eBPF packet hooks, flow collection and process-aware context. Kernel attach requirements and tested environments are documented explicitly.
 
 <sub>RUST · eBPF · OBSERVABILITY</sub>
 
 ---
 
+**[ANCHOR](https://github.com/vantacorehq/anchor)**
+
+File-integrity monitoring with SHA-256 baselines, parallel scans, live drift detection and machine-readable reports.
+
+<sub>RUST · SECURITY · FILE INTEGRITY</sub>
+
+---
+
 **[epoch-map](https://github.com/vantacorehq/epoch-map)**
 
-A fixed-capacity concurrent map designed around explicit slot states and bounded behavior.
+A fixed-capacity concurrent map with atomic slot ownership, explicit reclamation and a documented progress model.
 
 <sub>RUST · no_std · CONCURRENCY</sub>
 
 ---
 
-**[nexus-wal](https://github.com/vantacorehq/nexus-wal)**
+**[NEXUS-WAL](https://github.com/vantacorehq/nexus-wal)**
 
-Write-ahead logging focused on record integrity, recovery and interrupted writes.
+Append-only write-ahead logging with checksummed records, durability barriers, recovery and deterministic fault injection.
 
 <sub>RUST · STORAGE · RECOVERY</sub>
 
 </td><td width="50%" valign="top">
 
+**[Folio](https://github.com/vantacorehq/folio)**
+
+An append-only double-entry journal with idempotency keys, CRC-protected records, torn-write recovery and account-level statements.
+
+<sub>RUST · LEDGER · DURABILITY</sub>
+
+---
+
 **[zwrap](https://github.com/vantacorehq/zwrap)**
 
-A zero-dependency implementation of DEFLATE, zlib and gzip formats, including malformed-stream handling.
+A zero-dependency implementation of DEFLATE, zlib and gzip formats, with bounded decompression and malformed-stream handling.
 
 <sub>RUST · COMPRESSION · FORMATS</sub>
 
@@ -55,7 +71,7 @@ A zero-dependency implementation of DEFLATE, zlib and gzip formats, including ma
 
 **[RedactProxy](https://github.com/vantacorehq/RedactProxy)**
 
-Policy-driven filtering of sensitive data across HTTP and streaming response paths.
+A fail-closed privacy gateway for masking PII and secrets in LLM API requests and restoring reversible tokens across JSON and SSE responses.
 
 <sub>PYTHON · SECURITY · PRIVACY</sub>
 
@@ -63,7 +79,7 @@ Policy-driven filtering of sensitive data across HTTP and streaming response pat
 
 **[gridlock](https://github.com/vantacorehq/gridlock)**
 
-Deterministic liquidity clearing and constrained payment selection.
+Deterministic liquidity-saving payment selection with queue-prefix constraints, exact feasibility checks and budget-bounded search.
 
 <sub>ALGORITHMS · PAYMENTS · OPTIMIZATION</sub>
 
