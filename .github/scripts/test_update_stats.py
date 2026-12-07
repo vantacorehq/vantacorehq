@@ -39,6 +39,20 @@ class StatisticsTests(unittest.TestCase):
             places=2,
         )
 
+    def test_language_distribution_groups_small_languages_into_other(self) -> None:
+        languages = Counter({f"Language {index}": 1000 - index for index in range(12)})
+        svg = update_stats.render_svg(12, 4, languages)
+        root = ElementTree.fromstring(svg)
+        namespace = "{http://www.w3.org/2000/svg}"
+        text_nodes = [node.text or "" for node in root.iter(f"{namespace}text")]
+        self.assertIn("Other", text_nodes)
+        segments = [
+            node for node in root.findall(f"{namespace}rect")
+            if node.get("y") == "112" and node.get("height") == "12"
+            and node.get("fill") != "#242a32"
+        ]
+        self.assertAlmostEqual(sum(float(node.get("width")) for node in segments), 664.0, places=2)
+
     def test_empty_language_data_still_produces_valid_svg(self) -> None:
         svg = update_stats.render_svg(0, 0, Counter())
         root = ElementTree.fromstring(svg)
