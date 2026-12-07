@@ -103,8 +103,11 @@ def collect_statistics(repositories: list[dict]) -> tuple[Counter, int]:
 
 
 def render_svg(repository_count: int, stars: int, languages: Counter) -> str:
-    ranked = languages.most_common(len(PALETTE))
     total_bytes = sum(languages.values())
+    ranked = languages.most_common(max(0, len(PALETTE) - 1))
+    remainder = total_bytes - sum(byte_count for _, byte_count in ranked)
+    if remainder > 0:
+        ranked.append(("Other", remainder))
     bar_x, bar_y, bar_width = 28.0, 112, 664.0
 
     segments: list[str] = []
