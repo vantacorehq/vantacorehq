@@ -32,6 +32,14 @@
 
 ---
 
+## ENGINEERING SNAPSHOT
+
+<div align="center">
+  <img src="assets/engineering-stats.svg" width="720" alt="Live VantaCore repository and language statistics" />
+</div>
+
+---
+
 <div align="center">
 
 [WORK WITH VANTACORE](https://github.com/vantacorehq/orders) &nbsp;·&nbsp; [SECURITY](SECURITY.md)
