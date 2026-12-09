@@ -1,47 +1,31 @@
-<div align="center">
+# VantaCore
 
-# VANTACORE
+Independent software engineering across systems, infrastructure, developer tooling, and automation.
 
-**SYSTEMS ENGINEERING** &nbsp;·&nbsp; **RUST** &nbsp;·&nbsp; **INFRASTRUCTURE**
+I build practical software with an emphasis on correctness, predictable behavior, clear interfaces, and maintainable implementations.
 
-[PROJECTS](https://github.com/vantacorehq?tab=repositories) &nbsp;/&nbsp; [ENGINEERING INQUIRIES](https://github.com/vantacorehq/orders) &nbsp;/&nbsp; [X](https://x.com/vantacorehq)
+## Projects
 
-</div>
+- **[NetScope](https://github.com/vantacorehq/netscope)** — Linux network observability with eBPF.
+- **[NEXUS-WAL](https://github.com/vantacorehq/nexus-wal)** — write-ahead logging and crash recovery.
+- **[epoch-map](https://github.com/vantacorehq/epoch-map)** — concurrent data structures and `no_std` engineering.
+- **[Folio](https://github.com/vantacorehq/folio)** — financial journaling and durable data handling.
+- **[GRIDLOCK](https://github.com/vantacorehq/gridlock)** — payment settlement and optimization.
+- **[ANCHOR](https://github.com/vantacorehq/anchor)** — file integrity and security.
+- **[RepoTrace](https://github.com/vantacorehq/RepoTrace)** — repository analysis and traceability.
+- **[ChangeProof](https://github.com/vantacorehq/ChangeProof)** — verifiable change tracking.
 
----
+## Engineering focus
 
-## SELECTED WORK
+- Systems programming and performance-sensitive components
+- Reliability, persistence, and recovery
+- Developer tools and repository workflows
+- Network, data, and automation infrastructure
+- Security-conscious design and explicit failure handling
 
-**[NetScope](https://github.com/vantacorehq/netscope)**  
-<sub>LINUX NETWORK OBSERVABILITY · eBPF</sub>
+## Links
 
-**[NEXUS-WAL](https://github.com/vantacorehq/nexus-wal)**  
-<sub>WRITE-AHEAD LOGGING · CRASH RECOVERY</sub>
+- [All repositories](https://github.com/vantacorehq?tab=repositories)
+- [Project and engineering inquiries](https://github.com/vantacorehq/orders)
+- [X](https://x.com/vantacorehq)
 
-**[epoch-map](https://github.com/vantacorehq/epoch-map)**  
-<sub>CONCURRENT DATA STRUCTURES · no_std</sub>
-
-**[Folio](https://github.com/vantacorehq/folio)**  
-<sub>FINANCIAL JOURNAL · DURABILITY</sub>
-
-**[GRIDLOCK](https://github.com/vantacorehq/gridlock)**  
-<sub>PAYMENT SETTLEMENT · OPTIMIZATION</sub>
-
-**[ANCHOR](https://github.com/vantacorehq/anchor)**  
-<sub>FILE INTEGRITY · SECURITY</sub>
-
----
-
-## ENGINEERING SNAPSHOT
-
-<div align="center">
-  <img src="assets/engineering-stats.svg" width="720" alt="Live VantaCore repository and language statistics" />
-</div>
-
----
-
-<div align="center">
-
-[WORK WITH VANTACORE](https://github.com/vantacorehq/orders) &nbsp;·&nbsp; [SECURITY](SECURITY.md)
-
-</div>
