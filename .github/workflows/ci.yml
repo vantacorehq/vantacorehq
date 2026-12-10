@@ -66,12 +66,14 @@ jobs:
           readme = readme_path.read_text(encoding="utf-8")
 
           required_markers = (
-              "VANTACORE",
-              "SYSTEMS ENGINEERING",
-              "SELECTED WORK",
-              "ENGINEERING INQUIRIES",
-              "@vantacode_rs",
-              "https://t.me/vantacode_rs",
+              "VantaCore",
+              "Engineering work",
+              "Systems, memory & storage",
+              "Runtime, compute & low-level execution",
+              "Observability, security & verification",
+              "Data systems & optimization",
+              "Work inquiries",
+              "https://github.com/vantacorehq/orders",
               "SECURITY.md",
           )
           missing_markers = [marker for marker in required_markers if marker not in readme]
@@ -85,6 +87,19 @@ jobs:
           missing_files = [name for name in required_files if not (root / name).is_file()]
           if missing_files:
               raise SystemExit("Missing required files: " + ", ".join(missing_files))
+
+          required_projects = (
+              "epoch-map", "nexus-wal", "pageclock", "vanta-alloc",
+              "zig-ringbuf", "zwrap", "warpforge", "clob", "vanta-sift",
+              "traceveil", "netscope", "RedactProxy", "anchor",
+              "ChangeProof", "folio", "gridlock", "NIHIL",
+          )
+          missing_projects = [
+              name for name in required_projects
+              if f"https://github.com/vantacorehq/{name}" not in readme
+          ]
+          if missing_projects:
+              raise SystemExit("README missing project links: " + ", ".join(missing_projects))
 
           class ImageSourceParser(HTMLParser):
               def __init__(self):
