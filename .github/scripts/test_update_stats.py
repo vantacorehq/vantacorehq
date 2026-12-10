@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import unittest
+from datetime import datetime, timezone
 from collections import Counter
 from unittest.mock import patch
 from xml.etree import ElementTree
@@ -10,6 +11,35 @@ import update_stats
 
 
 class StatisticsTests(unittest.TestCase):
+    def test_rate_limit_delay_accepts_delta_seconds(self) -> None:
+        now = datetime(2026, 12, 10, tzinfo=timezone.utc)
+        self.assertEqual(
+            update_stats.rate_limit_delay({"Retry-After": "12"}, 2, now),
+            12,
+        )
+
+    def test_rate_limit_delay_accepts_http_date(self) -> None:
+        now = datetime(2026, 12, 10, tzinfo=timezone.utc)
+        self.assertEqual(
+            update_stats.rate_limit_delay(
+                {"Retry-After": "Thu, 10 Dec 2026 00:00:18 GMT"},
+                1,
+                now,
+            ),
+            18,
+        )
+
+    def test_rate_limit_delay_falls_back_for_invalid_headers(self) -> None:
+        now = datetime(2026, 12, 10, tzinfo=timezone.utc)
+        self.assertEqual(
+            update_stats.rate_limit_delay(
+                {"Retry-After": "not-a-date", "X-RateLimit-Reset": "invalid"},
+                3,
+                now,
+            ),
+            8,
+        )
+
     def test_rendered_svg_is_valid_and_reports_portfolio_totals(self) -> None:
         svg = update_stats.render_svg(
             15,
