@@ -29,6 +29,34 @@ PALETTE = (
 )
 
 
+def rate_limit_delay(headers, attempt: int, now: datetime | None = None) -> int:
+    """Return a bounded retry delay for GitHub rate-limit responses."""
+    retry_after = headers.get("Retry-After")
+    if retry_after:
+        try:
+            return max(1, int(retry_after))
+        except (TypeError, ValueError):
+            try:
+                from email.utils import parsedate_to_datetime
+
+                retry_at = parsedate_to_datetime(retry_after)
+                if retry_at.tzinfo is None:
+                    retry_at = retry_at.replace(tzinfo=timezone.utc)
+                current = now or datetime.now(timezone.utc)
+                return max(1, int((retry_at - current).total_seconds()))
+            except (TypeError, ValueError, OverflowError):
+                pass
+
+    reset_at = headers.get("X-RateLimit-Reset")
+    if reset_at:
+        try:
+            current = now or datetime.now(timezone.utc)
+            return max(1, int(reset_at) - int(current.timestamp()) + 1)
+        except (TypeError, ValueError, OverflowError):
+            pass
+    return 2 ** attempt
+
+
 def get_json(url: str):
     """Fetch JSON with bounded retries and GitHub rate-limit awareness."""
     request = urllib.request.Request(url, headers=HEADERS)
@@ -41,12 +69,7 @@ def get_json(url: str):
             remaining = error.headers.get("X-RateLimit-Remaining")
             reset_at = error.headers.get("X-RateLimit-Reset")
             if error.code in (403, 429) and (remaining == "0" or retry_after):
-                if retry_after:
-                    delay = int(retry_after)
-                elif reset_at:
-                    delay = max(1, int(reset_at) - int(time.time()) + 1)
-                else:
-                    delay = 2 ** attempt
+                delay = rate_limit_delay(error.headers, attempt)
                 if delay > 30 or attempt == 3:
                     raise RuntimeError(
                         f"GitHub API rate limit prevents fetching {url}; retry after {delay}s"
