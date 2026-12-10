@@ -43,7 +43,11 @@ The work is implementation-led: explicit invariants, bounded resource use, deter
 
 ## ENGINEERING INQUIRIES
 
-For scoped systems, infrastructure, developer-tooling, or automation work, use the [engineering inquiry page](https://github.com/vantacorehq/orders).
+For scoped systems, infrastructure, developer-tooling, or automation work, contact me on **Telegram: [@vantacode_rs](https://t.me/vantacode_rs)**.
+
+A useful first message includes the problem, expected behavior, relevant environment or API, constraints, and a realistic deadline. Do not send credentials, seed phrases, private keys, or production secrets.
+
+The [engineering inquiry page](https://github.com/vantacorehq/orders) describes the intake process.
 
 ## SECURITY
 
