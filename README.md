@@ -48,7 +48,7 @@ I build software where correctness, resource behavior, and operational constrain
 
 ## Work inquiries
 
-For scoped engineering work, use the **[VantaCore engineering intake](https://github.com/vantacorehq/orders)**. A useful brief describes the expected behavior, target environment, constraints, acceptance criteria, and deadline.
+For scoped engineering work, use the **[VantaCore engineering intake](https://github.com/vantacorehq/orders)** or contact **[Telegram: @vantacode_rs](https://t.me/vantacode_rs)**. A useful brief describes the expected behavior, target environment, constraints, acceptance criteria, and deadline.
 
 Do not include credentials, private keys, seed phrases, or production secrets in public submissions.
 
@@ -59,4 +59,5 @@ For vulnerability reports and responsible disclosure, see [SECURITY.md](SECURITY
 ## Links
 
 - [All repositories](https://github.com/vantacorehq?tab=repositories)
+- [Telegram: @vantacode_rs](https://t.me/vantacode_rs)
 - [VantaCore on X](https://x.com/vantacorehq)
