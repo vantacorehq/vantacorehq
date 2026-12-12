@@ -67,6 +67,7 @@ jobs:
 
           required_markers = (
               "VantaCore",
+              "![Engineering activity](assets/engineering-stats.svg)",
               "Selected engineering work",
               "Compilers & execution",
               "Concurrency, memory & storage",
