@@ -67,12 +67,12 @@ jobs:
 
           required_markers = (
               "VantaCore",
-              "Engineering work",
-              "Systems, memory & storage",
-              "Runtime, compute & low-level execution",
-              "Observability, security & verification",
+              "Selected engineering work",
+              "Compilers & execution",
+              "Concurrency, memory & storage",
+              "Networking, observability & security",
               "Data systems & optimization",
-              "Work inquiries",
+              "Engineering inquiries",
               "https://github.com/vantacorehq/orders",
               "SECURITY.md",
           )
