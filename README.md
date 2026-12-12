@@ -4,6 +4,8 @@
 
 I build low-level software around explicit invariants: memory ownership, concurrency, execution semantics, durability, and measurable resource behavior.
 
+**Run the compiler, don't just read about it:** [SINGULARITY terminal showcase](https://github.com/vantacorehq/singularity#run-the-terminal-showcase) builds native x86-64 code, executes it, and checks it against an independent reference implementation.
+
 **Languages:** Rust · C · C++ · Zig · Python · x86-64 Assembly
 
 ## Selected engineering work
