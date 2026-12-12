@@ -8,6 +8,8 @@ I build low-level software around explicit invariants: memory ownership, concurr
 
 **Languages:** Rust · C · C++ · Zig · Python · x86-64 Assembly
 
+![Engineering activity](assets/engineering-stats.svg)
+
 ## Selected engineering work
 
 ### Compilers & execution
