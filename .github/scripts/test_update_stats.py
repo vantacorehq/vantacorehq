@@ -1,7 +1,10 @@
 """Offline tests for the VantaCore profile statistics generator."""
 from __future__ import annotations
 
+import io
 import unittest
+import urllib.error
+from email.message import Message
 from datetime import datetime, timezone
 from collections import Counter
 from unittest.mock import patch
@@ -11,6 +14,39 @@ import update_stats
 
 
 class StatisticsTests(unittest.TestCase):
+    @patch.object(update_stats.time, "sleep")
+    @patch.object(update_stats.urllib.request, "urlopen")
+    def test_get_json_retries_transient_server_error(self, urlopen, sleep) -> None:
+        failure = urllib.error.HTTPError(
+            "https://api.github.com/test", 503, "unavailable", Message(), None
+        )
+        urlopen.side_effect = [failure, io.BytesIO(b'{"ok": true}')]
+
+        self.assertEqual(
+            update_stats.get_json("https://api.github.com/test"),
+            {"ok": True},
+        )
+        self.assertEqual(urlopen.call_count, 2)
+        sleep.assert_called_once_with(1)
+
+    @patch.object(update_stats.time, "sleep")
+    @patch.object(update_stats.urllib.request, "urlopen")
+    def test_get_json_honors_rate_limit_retry_after(self, urlopen, sleep) -> None:
+        headers = Message()
+        headers["Retry-After"] = "3"
+        headers["X-RateLimit-Remaining"] = "0"
+        failure = urllib.error.HTTPError(
+            "https://api.github.com/test", 429, "rate limited", headers, None
+        )
+        urlopen.side_effect = [failure, io.BytesIO(b'{"items": [1, 2]}')]
+
+        self.assertEqual(
+            update_stats.get_json("https://api.github.com/test"),
+            {"items": [1, 2]},
+        )
+        self.assertEqual(urlopen.call_count, 2)
+        sleep.assert_called_once_with(3)
+
     def test_rate_limit_delay_accepts_delta_seconds(self) -> None:
         now = datetime(2026, 12, 10, tzinfo=timezone.utc)
         self.assertEqual(
