@@ -2,42 +2,46 @@
 
 **Systems Engineering · Compilers · Runtimes · Infrastructure**
 
-Building low-level software where correctness, predictable behavior, and measurable performance are first-class requirements.
+Building software at the boundary of systems, performance, and correctness.
 
 ---
 
-## Selected engineering work
+## Engineering domains
 
 ### Compilers & execution
 
 - **[SINGULARITY](https://github.com/vantacorehq/singularity)** — x86-64 JIT compiler with validated IR, optimization passes, register caching, native code generation, and differential execution tests.
-- **[WARPForge](https://github.com/vantacorehq/warpforge)** — systems tooling and build infrastructure.
-- **[ZWrap](https://github.com/vantacorehq/zwrap)** — low-level Zig tooling and systems interfaces.
+- **[warpforge](https://github.com/vantacorehq/warpforge)** — systems tooling and build infrastructure.
+- **[zwrap](https://github.com/vantacorehq/zwrap)** — low-level Zig tooling and systems interfaces.
 
 ### Concurrency, memory & storage
 
-- **[epoch-map](https://github.com/vantacorehq/epoch-map)** — concurrent hash map with epoch-based memory reclamation and no_std support.
-- **[NEXUS-WAL](https://github.com/vantacorehq/nexus-wal)** — write-ahead log with checksummed records, recovery logic, and filesystem crash-recovery tests.
+- **[epoch-map](https://github.com/vantacorehq/epoch-map)** — concurrent hash map with epoch-based memory reclamation and `no_std` support.
+- **[nexus-wal](https://github.com/vantacorehq/nexus-wal)** — write-ahead log with checksummed records, recovery logic, and filesystem crash-recovery tests.
 - **[vanta-alloc](https://github.com/vantacorehq/vanta-alloc)** — allocator and memory-management implementation.
-- **[PageClock](https://github.com/vantacorehq/pageclock)** — page-replacement implementation with deterministic workload testing.
+- **[pageclock](https://github.com/vantacorehq/pageclock)** — page-replacement implementation with deterministic workload testing.
 - **[zig-ringbuf](https://github.com/vantacorehq/zig-ringbuf)** — ring-buffer data structure in Zig.
 
 ### Networking, observability & security
 
-- **[NetScope](https://github.com/vantacorehq/netscope)** — Linux network observability using eBPF, terminal dashboards, and Prometheus metrics.
-- **[TraceVeil](https://github.com/vantacorehq/traceveil)** — trace processing with explicit timestamp handling and boundary-focused tests.
+- **[netscope](https://github.com/vantacorehq/netscope)** — Linux network observability using eBPF, terminal dashboards, and Prometheus metrics.
+- **[traceveil](https://github.com/vantacorehq/traceveil)** — trace processing with explicit timestamp handling and boundary-focused tests.
 - **[RedactProxy](https://github.com/vantacorehq/RedactProxy)** — proxy-side data redaction.
 - **[NIHIL](https://github.com/vantacorehq/NIHIL)** — security-focused systems project.
 - **[anchor](https://github.com/vantacorehq/anchor)** — systems security and reliability tooling.
 
-### Data systems & optimization
+### Verification, data & financial systems
 
-- **[STATEFORGE](https://github.com/vantacorehq/stateforge)** — Haskell explicit-state model checker with deterministic exploration, invariant checking, deadlock analysis, and replayable counterexamples.
-- **[Vanta-Sift](https://github.com/vantacorehq/vanta-sift)** — high-performance byte searching with SIMD paths and memory-boundary tests.
-- **[CLOB](https://github.com/vantacorehq/clob)** — C++ limit-order-book engine with price-time priority and integer tick accounting.
-- **[Folio](https://github.com/vantacorehq/folio)** — append-only double-entry journal with balanced-entry validation and recovery.
-- **[GRIDLOCK](https://github.com/vantacorehq/gridlock)** — queued RTGS settlement with liquidity constraints and batch optimization.
+- **[stateforge](https://github.com/vantacorehq/stateforge)** — Haskell explicit-state model checker with deterministic exploration, invariant checking, deadlock analysis, and replayable counterexamples.
+- **[vanta-sift](https://github.com/vantacorehq/vanta-sift)** — high-performance byte searching with SIMD paths and memory-boundary tests.
+- **[clob](https://github.com/vantacorehq/clob)** — C++ limit-order-book engine with price-time priority and integer tick accounting.
+- **[folio](https://github.com/vantacorehq/folio)** — append-only double-entry journal with balanced-entry validation and recovery.
+- **[gridlock](https://github.com/vantacorehq/gridlock)** — queued RTGS settlement with liquidity constraints and batch optimization.
 - **[ChangeProof](https://github.com/vantacorehq/ChangeProof)** — change verification and integrity tooling.
+
+### Engineering operations
+
+- **[orders](https://github.com/vantacorehq/orders)** — engineering intake and project-scoping workflow.
 
 ## Languages
 
