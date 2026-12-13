@@ -4,9 +4,9 @@
 
 Building software where correctness, performance, and explicit behavior matter.
 
-## Engineering domains
+## Selected engineering work
 
-### Compilers, execution & GPU performance
+### Compilers & execution
 
 - **[SINGULARITY](https://github.com/vantacorehq/singularity)** — native x86-64 JIT compiler with validated IR, optimization passes, register caching, and differential execution tests.
 - **[warpforge](https://github.com/vantacorehq/warpforge)** — CUDA C++ memory-access analysis, warp-divergence modeling, and executable GPU kernel benchmarks.
@@ -21,7 +21,7 @@ Building software where correctness, performance, and explicit behavior matter.
 - **[zig-ringbuf](https://github.com/vantacorehq/zig-ringbuf)** — ring-buffer data structure implemented in Zig.
 - **[zwrap](https://github.com/vantacorehq/zwrap)** — dependency-free Rust implementation of DEFLATE, zlib, and gzip, with parser fuzz targets.
 
-### Networking, observability & data security
+### Networking, observability & security
 
 - **[netscope](https://github.com/vantacorehq/netscope)** — Linux network observability using eBPF, terminal dashboards, and Prometheus metrics.
 - **[traceveil](https://github.com/vantacorehq/traceveil)** — trace processing with explicit timestamp handling and boundary-focused tests.
@@ -29,7 +29,7 @@ Building software where correctness, performance, and explicit behavior matter.
 - **[anchor](https://github.com/vantacorehq/anchor)** — filesystem integrity monitoring with versioned SHA-256 baselines and drift detection.
 - **[ChangeProof](https://github.com/vantacorehq/ChangeProof)** — change verification and integrity tooling.
 
-### Verification, optimization & financial systems
+### Data systems & optimization
 
 - **[stateforge](https://github.com/vantacorehq/stateforge)** — Haskell explicit-state model checker with invariant checking, deadlock analysis, and replayable counterexamples.
 - **[NIHIL](https://github.com/vantacorehq/NIHIL)** — finite-domain constraint solver with propagation, bounded search, and linear branch-and-bound optimization.
