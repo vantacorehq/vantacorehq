@@ -54,7 +54,7 @@ Correctness is tested at boundaries, under contention, and across failure paths.
 
 ## Engineering inquiries
 
-For scoped engineering work, use the **[engineering intake](https://github.com/vantacorehq/orders)** or contact **[Telegram](https://t.me/vantacode_rs)**.
+For scoped engineering work, use the **[engineering intake](https://github.com/vantacorehq/orders)**. For public project updates, follow **[VantaCore on X](https://x.com/vantacorehq)**.
 
 A useful brief defines expected behavior, target environment, constraints, acceptance criteria, and deadline. Never submit credentials, private keys, seed phrases, or production secrets in public issues.
 
