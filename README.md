@@ -11,25 +11,36 @@ VantaCore builds practical software systems with an emphasis on correctness, exp
 ### Systems and runtimes
 
 - **[SINGULARITY](https://github.com/vantacorehq/singularity)** — native x86-64 JIT compiler with validated IR, optimization passes, and differential execution tests.
-- **[NEXUS-WAL](https://github.com/vantacorehq/nexus-wal)** — write-ahead log with checksummed records, recovery logic, and crash-recovery testing.
+- **[nexus-wal](https://github.com/vantacorehq/nexus-wal)** — write-ahead log with checksummed records, recovery logic, and crash-recovery testing.
 - **[epoch-map](https://github.com/vantacorehq/epoch-map)** — concurrent hash map using epoch-based memory reclamation.
+- **[vanta-alloc](https://github.com/vantacorehq/vanta-alloc)** — Rust bump allocator backed by native virtual memory, with aligned atomic allocation.
+- **[pageclock](https://github.com/vantacorehq/pageclock)** — fixed-frame clock-sweep buffer pool with pin tracking, dirty-page writeback, and checksums.
+- **[zig-ringbuf](https://github.com/vantacorehq/zig-ringbuf)** — bounded SPSC ring buffer and caller-backed bump arena in Zig.
+- **[zwrap](https://github.com/vantacorehq/zwrap)** — dependency-free DEFLATE, zlib, and gzip implementation with parser fuzz targets.
+- **[vanta-sift](https://github.com/vantacorehq/vanta-sift)** — Linux x86-64 byte-search engine with GNU Assembly, SIMD scanning, and a streaming CLI.
 - **[warpforge](https://github.com/vantacorehq/warpforge)** — CUDA memory-access analysis, warp-divergence modeling, and executable kernel benchmarks.
 
 ### Financial and data systems
 
 - **[COSTGRAPH](https://github.com/vantacorehq/costgraph)** — deterministic cost attribution with exact integer allocation and auditable operation-level reports.
-- **[CLOB](https://github.com/vantacorehq/clob)** — limit-order-book engine implementing price-time priority and integer tick accounting.
-- **[Folio](https://github.com/vantacorehq/folio)** — append-only double-entry journal with balanced-entry validation and recovery.
-- **[GRIDLOCK](https://github.com/vantacorehq/gridlock)** — queued RTGS settlement with liquidity constraints and batch optimization.
+- **[clob](https://github.com/vantacorehq/clob)** — limit-order-book engine implementing price-time priority and integer tick accounting.
+- **[folio](https://github.com/vantacorehq/folio)** — append-only double-entry journal with balanced-entry validation and recovery.
+- **[gridlock](https://github.com/vantacorehq/gridlock)** — queued RTGS settlement with liquidity constraints and batch optimization.
 - **[NIHIL](https://github.com/vantacorehq/NIHIL)** — finite-domain constraint solver with propagation, bounded search, and branch-and-bound optimization.
-
-### Infrastructure and security
-
-- **[NetScope](https://github.com/vantacorehq/netscope)** — Linux network observability using eBPF, terminal dashboards, and Prometheus metrics.
-- **[RedactProxy](https://github.com/vantacorehq/RedactProxy)** — proxy-side PII and secret redaction for LLM API traffic.
-- **[Anchor](https://github.com/vantacorehq/anchor)** — filesystem integrity monitoring with versioned SHA-256 baselines and drift detection.
-- **[ChangeProof](https://github.com/vantacorehq/ChangeProof)** — change verification and integrity tooling.
 - **[stateforge](https://github.com/vantacorehq/stateforge)** — explicit-state model checker with invariant checking, deadlock analysis, and replayable counterexamples.
+
+### Infrastructure, observability and security
+
+- **[netscope](https://github.com/vantacorehq/netscope)** — Linux network observability using eBPF, terminal dashboards, and Prometheus metrics.
+- **[Traceveil](https://github.com/vantacorehq/traceveil)** — streaming network-flow reconstruction, traffic analytics, anomaly detection, and graph exports.
+- **[RedactProxy](https://github.com/vantacorehq/RedactProxy)** — proxy-side PII and secret redaction for LLM API traffic.
+- **[anchor](https://github.com/vantacorehq/anchor)** — filesystem integrity monitoring with versioned SHA-256 baselines and drift detection.
+- **[ChangeProof](https://github.com/vantacorehq/ChangeProof)** — change verification and integrity tooling.
+
+### Workflow automation
+
+- **[MIMIC](https://github.com/vantacorehq/Mimic)** — controlled business-workflow runtime with dependency validation, simulation, approval gates, specialist agents, and an auditable event trail.
+- **[orders](https://github.com/vantacorehq/orders)** — structured engineering intake with a local brief validator.
 
 ## Engineering approach
 
