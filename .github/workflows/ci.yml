@@ -93,7 +93,7 @@ jobs:
           required_projects = (
               "singularity", "nexus-wal", "epoch-map", "vanta-alloc",
               "pageclock", "zig-ringbuf", "zwrap", "vanta-sift",
-              "warpforge", "netscope", "traceveil", "RedactProxy",
+              "warpforge", "netscope", "Traceveil", "RedactProxy",
               "anchor", "ChangeProof", "costgraph", "clob", "folio",
               "gridlock", "NIHIL", "stateforge", "Mimic",
           )
