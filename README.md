@@ -32,7 +32,7 @@ VantaCore builds practical software systems with an emphasis on correctness, exp
 ### Infrastructure, observability and security
 
 - **[netscope](https://github.com/vantacorehq/netscope)** — Linux network observability using eBPF, terminal dashboards, and Prometheus metrics.
-- **[Traceveil](https://github.com/vantacorehq/traceveil)** — streaming network-flow reconstruction, traffic analytics, anomaly detection, and graph exports.
+- **[Traceveil](https://github.com/vantacorehq/Traceveil)** — streaming network-flow reconstruction, traffic analytics, anomaly detection, and graph exports.
 - **[RedactProxy](https://github.com/vantacorehq/RedactProxy)** — proxy-side PII and secret redaction for LLM API traffic.
 - **[anchor](https://github.com/vantacorehq/anchor)** — filesystem integrity monitoring with versioned SHA-256 baselines and drift detection.
 - **[ChangeProof](https://github.com/vantacorehq/ChangeProof)** — change verification and integrity tooling.
@@ -57,10 +57,12 @@ Rust · C · C++ · Zig · Haskell · Python · x86-64 Assembly
 
 For a scoped engineering request, start with the **[engineering intake](https://github.com/vantacorehq/orders)**.
 
+For direct contact and project discussions, message **[VantaCore on Telegram](https://t.me/vantacode_rs)**.
+
 A useful brief includes the problem, expected behavior, target environment, constraints, and acceptance criteria. Do not include credentials, private keys, seed phrases, or production secrets in public issues.
 
 For vulnerability reports and responsible disclosure, see **[SECURITY.md](SECURITY.md)**.
 
 ---
 
-[Repositories](https://github.com/vantacorehq?tab=repositories) · [X](https://x.com/vantacorehq)
+[Repositories](https://github.com/vantacorehq?tab=repositories) · [Telegram](https://t.me/vantacode_rs) · [X](https://x.com/vantacorehq)
