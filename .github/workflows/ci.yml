@@ -69,14 +69,15 @@ jobs:
               "VantaCore",
               "![Engineering activity](assets/engineering-stats.svg)",
               "Selected engineering work",
-              "Compilers & execution",
-              "Concurrency, memory & storage",
-              "Networking, observability & security",
-              "Data systems & optimization",
+              "Systems, runtimes & performance",
+              "Storage, memory & concurrency",
+              "Infrastructure, networking & security",
+              "Financial & data systems",
               "Engineering inquiries",
               "https://github.com/vantacorehq/orders",
               "SECURITY.md",
           )
+
           missing_markers = [marker for marker in required_markers if marker not in readme]
           if missing_markers:
               raise SystemExit("README missing required sections: " + ", ".join(missing_markers))
@@ -90,11 +91,13 @@ jobs:
               raise SystemExit("Missing required files: " + ", ".join(missing_files))
 
           required_projects = (
-              "epoch-map", "nexus-wal", "pageclock", "vanta-alloc",
-              "zig-ringbuf", "zwrap", "warpforge", "clob", "vanta-sift",
-              "traceveil", "netscope", "RedactProxy", "anchor",
-              "ChangeProof", "folio", "gridlock", "NIHIL",
+              "singularity", "nexus-wal", "epoch-map", "vanta-alloc",
+              "pageclock", "zig-ringbuf", "zwrap", "vanta-sift",
+              "warpforge", "netscope", "traceveil", "RedactProxy",
+              "anchor", "ChangeProof", "costgraph", "clob", "folio",
+              "gridlock", "NIHIL", "stateforge", "Mimic",
           )
+
           missing_projects = [
               name for name in required_projects
               if f"https://github.com/vantacorehq/{name}" not in readme
