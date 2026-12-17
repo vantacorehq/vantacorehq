@@ -89,7 +89,7 @@ VantaCore is an independent engineering workspace focused on systems software, i
 
 ## Technology
 
-Rust · C · C++ · Zig · Haskell · Python · x86-64 Assembly
+Rust · C · C++ · Zig · Python · Haskell · Java · x86-64 Assembly
 
 ## Contact
 
