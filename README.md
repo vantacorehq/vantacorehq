@@ -14,7 +14,7 @@ Systems · Infrastructure · Security · Financial Engineering
 
 ---
 
-VantaCore is an independent engineering workspace focused on systems software, infrastructure tooling, security, and deterministic financial technology. Projects are built around explicit behavior, testable invariants, and implementation detail—not presentation demos.
+VantaCore is an independent engineering workspace focused on systems software, infrastructure tooling, security, reliability engineering, and deterministic financial technology. Projects are built around explicit behavior, testable invariants, and implementation detail—not presentation demos.
 
 ![Engineering activity](assets/engineering-stats.svg)
 
@@ -22,57 +22,63 @@ VantaCore is an independent engineering workspace focused on systems software, i
 
 ### Systems, runtimes & performance
 
-**[SINGULARITY](https://github.com/vantacorehq/singularity)** · Native x86-64 JIT compiler with validated IR and optimization passes.
+**[SINGULARITY](https://github.com/vantacorehq/singularity)** · Native x86-64 JIT compiler with validated IR, optimization passes, register allocation, and executable-memory management.
 
-**[vanta-sift](https://github.com/vantacorehq/vanta-sift)** · High-performance byte search combining GNU Assembly, SIMD scanning, and a streaming CLI.
+**[vanta-sift](https://github.com/vantacorehq/vanta-sift)** · Byte-search engine combining GNU Assembly, SIMD scanning, and a bounded-memory streaming CLI.
 
-**[warpforge](https://github.com/vantacorehq/warpforge)** · CUDA memory-access analysis, warp-divergence modeling, and kernel benchmarks.
+**[warpforge](https://github.com/vantacorehq/warpforge)** · CUDA memory-access analysis, warp-divergence modeling, and executable GPU benchmarks.
 
 **[zig-ringbuf](https://github.com/vantacorehq/zig-ringbuf)** · Bounded SPSC ring buffer and caller-backed arena in Zig.
 
 ### Storage, memory & concurrency
 
-**[nexus-wal](https://github.com/vantacorehq/nexus-wal)** · Checksummed write-ahead log, recovery logic, and crash-recovery tests.
+**[nexus-wal](https://github.com/vantacorehq/nexus-wal)** · Checksummed write-ahead log, group commit, and deterministic crash recovery.
 
-**[epoch-map](https://github.com/vantacorehq/epoch-map)** · Concurrent hash map with epoch-based memory reclamation.
+**[epoch-map](https://github.com/vantacorehq/epoch-map)** · Fixed-capacity concurrent hash map with explicit reader pinning and reclamation.
 
 **[pageclock](https://github.com/vantacorehq/pageclock)** · Clock-sweep buffer pool with pin tracking, dirty-page writeback, and checksums.
 
 **[vanta-alloc](https://github.com/vantacorehq/vanta-alloc)** · Rust bump allocator backed by native virtual memory.
 
-**[zwrap](https://github.com/vantacorehq/zwrap)** · Dependency-free DEFLATE, zlib, and gzip implementation.
+**[zwrap](https://github.com/vantacorehq/zwrap)** · Dependency-free DEFLATE, zlib, and gzip implementation with bounded decoding and fuzz targets.
 
 ### Infrastructure, networking & security
 
-**[netscope](https://github.com/vantacorehq/netscope)** · Linux network observability with eBPF, terminal dashboards, and Prometheus metrics.
+**[netscope](https://github.com/vantacorehq/netscope)** · Linux network observability with eBPF, process attribution, terminal dashboards, and Prometheus metrics.
 
-**[Traceveil](https://github.com/vantacorehq/Traceveil)** · Network-flow reconstruction, traffic analytics, anomaly detection, and graph exports.
+**[Traceveil](https://github.com/vantacorehq/traceveil)** · Streaming network-flow reconstruction, anomaly detection, graph analytics, and session insights.
 
-**[RedactProxy](https://github.com/vantacorehq/RedactProxy)** · Proxy-side PII and secret redaction for LLM API traffic.
+**[AFTERIMAGE](https://github.com/vantacorehq/afterimage)** · Incident reconstruction from heterogeneous logs with causal links, service graphs, and anomaly analysis.
 
-**[anchor](https://github.com/vantacorehq/anchor)** · Filesystem integrity monitoring with versioned SHA-256 baselines.
+**[RedactProxy](https://github.com/vantacorehq/RedactProxy)** · Policy-driven PII and secret filtering for OpenAI-compatible and Anthropic API traffic.
 
-**[ChangeProof](https://github.com/vantacorehq/ChangeProof)** · Change verification and integrity tooling.
+**[anchor](https://github.com/vantacorehq/anchor)** · Filesystem integrity monitoring with versioned SHA-256 baselines and drift detection.
+
+**[ChangeProof](https://github.com/vantacorehq/ChangeProof)** · Comparative evidence that changed tests detect implementation changes.
+
+### Verification, reliability & experimentation
+
+**[STATEFORGE](https://github.com/vantacorehq/stateforge)** · Explicit-state model checker with invariant, deadlock, and counterexample analysis.
+
+**[CHAOS FACTORY](https://github.com/vantacorehq/chaos-factory)** · Multi-language resilience laboratory for controlled workload degradation and failure experiments.
+
+**[NIHIL](https://github.com/vantacorehq/NIHIL)** · Finite-domain constraint solver with propagation, bounded search, and linear optimization.
 
 ### Financial & data systems
 
-**[COSTGRAPH](https://github.com/vantacorehq/costgraph)** · Deterministic cost attribution with exact integer allocation.
+**[COSTGRAPH](https://github.com/vantacorehq/costgraph)** · Deterministic cost attribution with exact integer allocation, reconciliation, and execution-fee ingestion.
 
-**[clob](https://github.com/vantacorehq/clob)** · Limit-order-book engine with price-time priority and integer tick accounting.
+**[CLOB](https://github.com/vantacorehq/clob)** · C++ limit-order-book engine with price-time priority, integer ticks, and explicit execution reports.
 
-**[folio](https://github.com/vantacorehq/folio)** · Append-only double-entry journal with balanced-entry validation.
+**[Folio](https://github.com/vantacorehq/folio)** · Append-only double-entry journal with balanced-entry validation and indexed statements.
 
-**[gridlock](https://github.com/vantacorehq/gridlock)** · Queued RTGS settlement with liquidity constraints and batch optimization.
-
-**[NIHIL](https://github.com/vantacorehq/NIHIL)** · Finite-domain constraint solver with propagation and bounded search.
-
-**[stateforge](https://github.com/vantacorehq/stateforge)** · Explicit-state model checker with invariant and deadlock analysis.
+**[GRIDLOCK](https://github.com/vantacorehq/gridlock)** · Queued payment-clearing engine with liquidity constraints and deterministic batch optimization.
 
 ### Workflow automation
 
-**[MIMIC](https://github.com/vantacorehq/Mimic)** · Business-workflow runtime with dependency validation, simulation, approval gates, and an auditable event trail.
+**[MIMIC](https://github.com/vantacorehq/Mimic)** · Workflow runtime with dependency validation, simulation, approval gates, recovery controls, and a hash-chained audit trail.
 
-**[orders](https://github.com/vantacorehq/orders)** · Structured engineering intake with a local brief validator.
+**[orders](https://github.com/vantacorehq/orders)** · Structured engineering intake with validation and reproducible request briefs.
 
 ## Engineering principles
 
