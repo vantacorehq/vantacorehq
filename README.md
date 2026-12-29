@@ -46,6 +46,8 @@ VantaCore is an independent engineering workspace focused on systems software, i
 
 **[netscope](https://github.com/vantacorehq/netscope)** · Linux network observability with eBPF, process attribution, terminal dashboards, and Prometheus metrics.
 
+**[Vanta Sentinel](https://github.com/vantacorehq/vanta-sentinel)** · Rust source-to-runtime evidence pipeline with policy parsing, integrity-checked snapshots, source scanning, process supervision, and incident inspection.
+
 **[Traceveil](https://github.com/vantacorehq/traceveil)** · Streaming network-flow reconstruction, anomaly detection, graph analytics, and session insights.
 
 **[AFTERIMAGE](https://github.com/vantacorehq/afterimage)** · Incident reconstruction from heterogeneous logs with causal links, service graphs, and anomaly analysis.
