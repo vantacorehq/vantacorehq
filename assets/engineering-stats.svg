@@ -6,12 +6,12 @@
 <text x="28" y="62" class="muted">PUBLIC NON-FORK REPOSITORIES · LANGUAGE DISTRIBUTION BY BYTES</text>
 <text x="28" y="94" class="metric">29</text>
 <text x="94" y="94" class="muted">repositories</text>
-<text x="280" y="94" class="metric">1</text>
+<text x="280" y="94" class="metric">2</text>
 <text x="333" y="94" class="muted">stars</text>
 <rect x="28" y="112" width="664" height="12" rx="2" fill="#242a32"/>
-<rect x="28.00" y="112" width="392.32" height="12" fill="#e6b450"/><rect x="420.32" y="112" width="164.87" height="12" fill="#c4cbd4"/><rect x="585.19" y="112" width="30.72" height="12" fill="#91a0b2"/><rect x="615.91" y="112" width="22.45" height="12" fill="#70849a"/><rect x="638.36" y="112" width="10.30" height="12" fill="#c28f58"/><rect x="648.66" y="112" width="10.12" height="12" fill="#8b806e"/><rect x="658.79" y="112" width="7.81" height="12" fill="#718c87"/><rect x="666.59" y="112" width="25.41" height="12" fill="#566576"/>
+<rect x="28.00" y="112" width="392.53" height="12" fill="#e6b450"/><rect x="420.53" y="112" width="164.74" height="12" fill="#c4cbd4"/><rect x="585.28" y="112" width="30.69" height="12" fill="#91a0b2"/><rect x="615.97" y="112" width="22.43" height="12" fill="#70849a"/><rect x="638.40" y="112" width="10.30" height="12" fill="#c28f58"/><rect x="648.70" y="112" width="10.11" height="12" fill="#8b806e"/><rect x="658.81" y="112" width="7.80" height="12" fill="#718c87"/><rect x="666.61" y="112" width="25.39" height="12" fill="#566576"/>
 <circle cx="34" cy="155" r="4" fill="#e6b450"/><text x="48" y="160" class="label">Rust</text><text x="692" y="160" text-anchor="end" class="value">59.1%</text><circle cx="34" cy="181" r="4" fill="#c4cbd4"/><text x="48" y="186" class="label">Python</text><text x="692" y="186" text-anchor="end" class="value">24.8%</text><circle cx="34" cy="207" r="4" fill="#91a0b2"/><text x="48" y="212" class="label">C</text><text x="692" y="212" text-anchor="end" class="value">4.6%</text><circle cx="34" cy="233" r="4" fill="#70849a"/><text x="48" y="238" class="label">C++</text><text x="692" y="238" text-anchor="end" class="value">3.4%</text><circle cx="34" cy="259" r="4" fill="#c28f58"/><text x="48" y="264" class="label">HTML</text><text x="692" y="264" text-anchor="end" class="value">1.6%</text><circle cx="34" cy="285" r="4" fill="#8b806e"/><text x="48" y="290" class="label">Haskell</text><text x="692" y="290" text-anchor="end" class="value">1.5%</text><circle cx="34" cy="311" r="4" fill="#718c87"/><text x="48" y="316" class="label">Zig</text><text x="692" y="316" text-anchor="end" class="value">1.2%</text><circle cx="34" cy="337" r="4" fill="#566576"/><text x="48" y="342" class="label">Other</text><text x="692" y="342" text-anchor="end" class="value">3.8%</text>
-<text x="28" y="365" class="foot">Updated 2026-12-30 14:19 UTC · Source: GitHub public repository and language APIs</text>
+<text x="28" y="365" class="foot">Updated 2026-12-31 14:32 UTC · Source: GitHub public repository and language APIs</text>
 <style>
 .heading {font:700 14px system-ui,sans-serif;letter-spacing:1.8px;fill:#e8ebf0}
 .muted {font:10px system-ui,sans-serif;fill:#8d96a5;letter-spacing:.8px}
