@@ -6,7 +6,7 @@
 
 Systems · Infrastructure · Security · Financial Engineering
 
-[GitHub](https://github.com/vantacorehq?tab=repositories) · [Telegram: @vantacode_rs](https://t.me/vantacode_rs) · [X: @vantacorehq](https://x.com/vantacorehq)
+[GitHub](https://github.com/vantacorehq?tab=repositories) · [X: @vantacorehq](https://x.com/vantacorehq)
 
 [![Profile CI](https://github.com/vantacorehq/vantacorehq/actions/workflows/ci.yml/badge.svg)](https://github.com/vantacorehq/vantacorehq/actions/workflows/ci.yml)
 
@@ -95,7 +95,6 @@ Rust · C · C++ · Zig · Python · Haskell · Java · x86-64 Assembly
 
 ## Contact
 
-**Telegram:** [@vantacode_rs](https://t.me/vantacode_rs)  
 **X:** [@vantacorehq](https://x.com/vantacorehq)  
 **Engineering inquiries:** [GitHub Orders](https://github.com/vantacorehq/orders)
 
