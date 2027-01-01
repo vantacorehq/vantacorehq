@@ -82,7 +82,7 @@ VantaCore is an independent engineering workspace focused on systems software, i
 
 **[orders](https://github.com/vantacorehq/orders)** · Structured engineering intake with validation and reproducible request briefs.
 
-## Commercial Licensing & Releases
+## Engineering inquiries & Commercial Licensing & Releases
 
 The following flagship projects use AGPL-3.0-only, with commercial licensing available under separate written agreements.
 
