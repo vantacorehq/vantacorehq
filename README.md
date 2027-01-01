@@ -82,6 +82,21 @@ VantaCore is an independent engineering workspace focused on systems software, i
 
 **[orders](https://github.com/vantacorehq/orders)** · Structured engineering intake with validation and reproducible request briefs.
 
+## Commercial Licensing & Releases
+
+The following flagship projects use AGPL-3.0-only, with commercial licensing available under separate written agreements.
+
+| Product | Releases | Commercial licensing |
+|---|---|---|
+| [RedactProxy](https://github.com/vantacorehq/RedactProxy) | [GitHub Releases](https://github.com/vantacorehq/RedactProxy/releases) | [COMMERCIAL.md](https://github.com/vantacorehq/RedactProxy/blob/main/COMMERCIAL.md) |
+| [CLOB](https://github.com/vantacorehq/clob) | [GitHub Releases](https://github.com/vantacorehq/clob/releases) | [COMMERCIAL.md](https://github.com/vantacorehq/clob/blob/main/COMMERCIAL.md) |
+| [vanta-sift](https://github.com/vantacorehq/vanta-sift) | [GitHub Releases](https://github.com/vantacorehq/vanta-sift/releases) | [COMMERCIAL.md](https://github.com/vantacorehq/vanta-sift/blob/main/COMMERCIAL.md) |
+| [NetScope](https://github.com/vantacorehq/netscope) | [GitHub Releases](https://github.com/vantacorehq/netscope/releases) | [COMMERCIAL.md](https://github.com/vantacorehq/netscope/blob/main/COMMERCIAL.md) |
+
+Release workflows are configured to publish versioned assets and SHA-256 checksums when a `v*` tag is pushed. Platform support is product-specific and documented in each release. No v1.0.0 release is claimed until its tag-triggered workflow completes.
+
+Commercial enquiries: [@vantacorehq on X](https://x.com/vantacorehq).
+
 ## Engineering principles
 
 - **Correctness:** boundaries, invariants, contention, and failure paths are tested.
@@ -96,7 +111,7 @@ Rust · C · C++ · Zig · Python · Haskell · Java · x86-64 Assembly
 ## Contact
 
 **X:** [@vantacorehq](https://x.com/vantacorehq)  
-**Engineering inquiries:** [GitHub Orders](https://github.com/vantacorehq/orders)
+**Commercial enquiries:** [@vantacorehq](https://x.com/vantacorehq)
 
 Security reports and responsible disclosure: [SECURITY.md](SECURITY.md).
 
