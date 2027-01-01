@@ -1,0 +1,7 @@
+# Mirror these values into the GitHub repository Topics setting.
+topics:
+  - systems-engineering
+  - infrastructure
+  - security
+  - systems-programming
+  - software-engineering
