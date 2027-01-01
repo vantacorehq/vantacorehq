@@ -95,7 +95,7 @@ The following flagship projects use AGPL-3.0-only, with commercial licensing ava
 
 Release workflows are configured to publish versioned assets and SHA-256 checksums when a `v*` tag is pushed. Platform support is product-specific and documented in each release. No v1.0.0 release is claimed until its tag-triggered workflow completes.
 
-Commercial enquiries: [@vantacorehq on X](https://x.com/vantacorehq).
+Technical & contract enquiries: [aab808603@gmail.com](mailto:aab808603@gmail.com).
 
 ## Engineering principles
 
@@ -110,8 +110,8 @@ Rust · C · C++ · Zig · Python · Haskell · Java · x86-64 Assembly
 
 ## Contact
 
-**X:** [@vantacorehq](https://x.com/vantacorehq)  
-**Commercial enquiries:** [@vantacorehq](https://x.com/vantacorehq)
+**Technical & contract enquiries:** [aab808603@gmail.com](mailto:aab808603@gmail.com)  
+**X:** [@vantacorehq](https://x.com/vantacorehq)
 
 Security reports and responsible disclosure: [SECURITY.md](SECURITY.md).
 
